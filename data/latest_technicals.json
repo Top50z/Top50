@@ -1,0 +1,15 @@
+{
+  "asof": "2026-12-13",
+  "generated_at_utc": "2026-12-13T09:10:20.731669+00:00",
+  "source_rs": "https://raw.githubusercontent.com/lssee003/relative-strength/main/output/rs_stocks.csv",
+  "source_prices": "Yahoo Finance chart endpoint",
+  "source_catalyst": "https://raw.githubusercontent.com/catalystedgepro-wq/sec-catalyst-data/main/data/convergence_alerts.csv",
+  "catalyst_license": "CC BY 4.0",
+  "methodology": {
+    "price_score": "SMA alignment 0-10 + 10d-vs-50d range contraction 0-5 + 52-week-high proximity 0-5",
+    "volume_score": "10d/50d average-volume contraction 0-5 + buying pressure 0-5",
+    "buying_pressure": "20-session up-volume share and close-location average, equally weighted",
+    "fallback": "Frontend keeps legacy proxy scores when a ticker has no technical record."
+  },
+  "stocks": {}
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "week": "2026-W50",
+    "asof": "2026-12-13",
+    "top10": [
+      {
+        "ticker": "TBBB",
+        "theme": "Discount Stores",
+        "score": 69.84,
+        "grade": "B",
+        "price": 66.68,
+        "price_score": 15.92,
+        "volume_score": 6.26
+      },
+      {
+        "ticker": "BRZE",
+        "theme": "Software - Application",
+        "score": 69.66,
+        "grade": "B",
+        "price": 46.55,
+        "price_score": 19.55,
+        "volume_score": 10.0
+      },
+      {
+        "ticker": "PTC",
+        "theme": "Software - Application",
+        "score": 69.14,
+        "grade": "B",
+        "price": 196.2,
+        "price_score": 19.64,
+        "volume_score": 10.0
+      },
+      {
+        "ticker": "PEB",
+        "theme": "REIT - Hotel & Motel",
+        "score": 68.95,
+        "grade": "B",
+        "price": 21.71,
+        "price_score": 17.12,
+        "volume_score": 5.95
+      },
+      {
+        "ticker": "SLN",
+        "theme": "Biotechnology",
+        "score": 68.47,
+        "grade": "B",
+        "price": 19.86,
+        "price_score": 18.83,
+        "volume_score": 10.0
+      },
+      {
+        "ticker": "DRH",
+        "theme": "REIT - Hotel & Motel",
+        "score": 68.37,
+        "grade": "B",
+        "price": 14.92,
+        "price_score": 18.94,
+        "volume_score": 3.89
+      },
+      {
+        "ticker": "ARX",
+        "theme": "Insurance Brokers",
+        "score": 68.37,
+        "grade": "B",
+        "price": 20.04,
+        "price_score": 19.96,
+        "volume_score": 5.6
+      },
+      {
+        "ticker": "BWIN",
+        "theme": "Insurance Brokers",
+        "score": 68.34,
+        "grade": "B",
+        "price": 32.23,
+        "price_score": 18.84,
+        "volume_score": 7.44
+      },
+      {
+        "ticker": "SHO",
+        "theme": "REIT - Hotel & Motel",
+        "score": 67.75,
+        "grade": "B",
+        "price": 13.17,
+        "price_score": 18.16,
+        "volume_score": 5.12
+      },
+      {
+        "ticker": "SGRY",
+        "theme": "Medical Care Facilities",
+        "score": 67.69,
+        "grade": "B",
+        "price": 25.76,
+        "price_score": 15.7,
+        "volume_score": 10.0
+      }
+    ]
+  }
+]
