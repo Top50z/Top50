@@ -43,7 +43,7 @@ th:nth-child(2),td:nth-child(2){text-align:left;position:sticky;left:0;backgroun
 <li><b>ธีม 20:</b> ใช้ Industry เป็นธีม: (ค่าเฉลี่ย Percentile/99 ×10 + สัดส่วนหุ้นที่ Percentile ≥ 80 ×10) × min(จำนวนหุ้น, 3)/3</li>
 <li><b>RS 20:</b> Percentile/99 × 20</li>
 <li><b>โมเมนตัม 15 (ค่าแทน):</b> RS Percentile สูงสุดระหว่างปัจจุบันกับ 1, 3, 6 เดือนก่อน /99 × 15</li>
-<li><b>ตัวเร่ง 15:</b> คะแนน SEC จาก Catalyst Edge ÷ 110 × 15 (ต่ำสุด 0) ถ้าคุณให้คะแนนเองจะใช้ของคุณแทน ไม่มีข้อมูลได้ 0</li>
+<li><b>ตัวเร่ง 15:</b> คะแนน convergence จาก Catalyst Edge ÷ 100 × 15 (ต่ำสุด 0) เครื่องหมาย – คือไม่มีข้อมูล ถ้าคุณให้คะแนนเองจะใช้ของคุณแทน ไม่มีข้อมูลได้ 0</li>
 <li><b>ราคา 20 (ค่าแทน):</b> 20 × (1 − ระยะห่างจากจุดสูง 52 สัปดาห์ / 25%) ต่ำสุด 0</li>
 <li><b>วอลุ่ม 10 (ค่าแทน):</b> วอลุ่มเฉลี่ย 10 วัน ÷ 50 วัน ได้ 10 เมื่อ ≤0.6 ลดจนเป็น 0 เมื่อ ≥1.2</li>
 </ul><p>เกรด: A ≥80, B ≥65, C ≥50, ต่ำกว่านั้น D</p></details>
@@ -77,13 +77,13 @@ function run(){
     if($("liq").checked&&(price<10||b<4e5))continue;
     const mo=Math.max(p,...["1M","3M","6M"].map(m=>num(r,m+"_RS_Percentile")).filter(Number.isFinite));
     const v=[ts.get(r.Industry),p/99*20,mo/99*15,cats.get(r.Ticker.toUpperCase())??sec.get(r.Ticker.toUpperCase())??0,20*clamp(1-off/25),10*clamp((1.2-a/b)/.6)];
-    out.push({s:r.Ticker,th:r.Industry,v,c:v.reduce((x,y)=>x+y,0)})}
+    out.push({s:r.Ticker,none:!cats.has(r.Ticker.toUpperCase())&&!sec.has(r.Ticker.toUpperCase()),th:r.Industry,v,c:v.reduce((x,y)=>x+y,0)})}
   out.sort((x,y)=>y.c-x.c);
   const sel=ts.has($("pick").value)?$("pick").value:"";
   $("pick").innerHTML='<option value="">ทั้งหมด</option>'+[...ts.keys()].sort().map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join("");
   $("pick").value=sel;
   $("themes").innerHTML=[...ts].sort((x,y)=>y[1]-x[1]).slice(0,15).map(([t,s])=>`<li>${esc(t)}: ${s.toFixed(1)}/20 (${th.get(t).length} ตัว)</li>`).join("");
-  $("t").innerHTML=out.filter(o=>!sel||o.th===sel).slice(0,50).map((o,i)=>{const[g,k]=o.c>=80?["A","g"]:o.c>=65?["B","g"]:o.c>=50?["C","m"]:["D","b"];return`<tr><td>${i+1}</td><td><button data-s="${esc(o.s)}">${esc(o.s)}</button></td><td class="${k}">${o.c.toFixed(1)}</td><td class="${k}">${g}</td>${o.v.map(x=>`<td>${x.toFixed(1)}</td>`).join("")}<td>${esc(o.th)}</td></tr>`}).join("");
+  $("t").innerHTML=out.filter(o=>!sel||o.th===sel).slice(0,50).map((o,i)=>{const[g,k]=o.c>=80?["A","g"]:o.c>=65?["B","g"]:o.c>=50?["C","m"]:["D","b"];return`<tr><td>${i+1}</td><td><button data-s="${esc(o.s)}">${esc(o.s)}</button></td><td class="${k}">${o.c.toFixed(1)}</td><td class="${k}">${g}</td>${o.v.map((x,k)=>`<td>${k===3&&o.none?"–":x.toFixed(1)}</td>`).join("")}<td>${esc(o.th)}</td></tr>`}).join("");
   $("src").textContent=`${label} (ผ่านเกณฑ์ ${out.length} ตัว, ข้อมูลไม่ครบ ${skip} ตัว)`;
 }
 function load(text,from){
@@ -100,8 +100,8 @@ async function loadSec(){
     const cols=split(lines[0]||"").map(s=>s.trim().toLowerCase());
     const t=cols.indexOf("ticker"),s=["convergence_score","total_score","score","base_score"].map(n=>cols.indexOf(n)).find(i=>i>=0);
     if(t<0||s===undefined){$("secmsg").textContent="ยังอ่านคะแนน SEC ไม่ได้ คอลัมน์ในไฟล์คือ: "+cols.join(", ");return}
-    for(const l of lines.slice(1)){const c=split(l),x=Number(c[s]);if(c[t]&&Number.isFinite(x))sec.set(c[t].trim().toUpperCase(),clamp(x/110)*15)}
-    $("secmsg").textContent=`โหลดคะแนน SEC แล้ว ${sec.size} ตัว`;run()}
+    for(const l of lines.slice(1)){const c=split(l),x=Number(c[s]);if(c[t]&&Number.isFinite(x))sec.set(c[t].trim().toUpperCase(),clamp(x/100)*15)}
+    $("secmsg").textContent=`โหลดคะแนน Catalyst แล้ว ${sec.size} ตัว คะแนนมากกว่า 0 มี ${[...sec.values()].filter(v=>v>0).length} ตัว สูงสุด ${[...sec.values()].reduce((a,b)=>Math.max(a,b),0).toFixed(1)}/15`;run()}
   catch(x){$("secmsg").textContent="โหลดคะแนน SEC ไม่สำเร็จ ตัวเร่งจะใช้เฉพาะคะแนนที่คุณใส่เอง"}}
 $("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;picked=true;try{load(await f.text(),`จากไฟล์ ${f.name}`)}catch(x){$("src").textContent="อ่านไฟล์ไม่ได้ ลองเลือกใหม่อีกครั้ง"}};
 async function auto(){
