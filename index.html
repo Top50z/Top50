@@ -37,17 +37,24 @@ th:nth-child(2),td:nth-child(2){text-align:left;position:sticky;left:0;backgroun
 <p><label>หรือเลือกไฟล์เอง <input type="file" id="file" accept=".csv,text/csv"></label></p>
 <p><label><input type="checkbox" id="liq" checked> เฉพาะราคา ≥ $10 และวอลุ่มเฉลี่ย 50 วัน ≥ 400,000</label></p>
 <details><summary>ให้คะแนนตัวเร่งเอง (0–15)</summary><p>บรรทัดละหนึ่งตัว เช่น NVDA=12</p><textarea id="cat" aria-label="คะแนนตัวเร่ง"></textarea></details>
+<details><summary>ธีมที่กำหนดเอง</summary><p>บรรทัดละหนึ่งธีม เช่น ชื่อธีม=หุ้น1,หุ้น2 หุ้นในรายการนี้จะใช้ธีมนี้แทน Industry</p><textarea id="mine" aria-label="ธีมที่กำหนดเอง">Cybersecurity=CRWD,PANW,ZS,FTNT,OKTA,NET,S,CHKP,QLYS,TENB,RPD,VRNS,SAIL,RBRK
+Quantum Computing=IONQ,RGTI,QBTS,QUBT
+Post-Quantum Cryptography=LAES,ARQQ,BTQ</textarea></details>
 <p id="secmsg" role="status"></p>
 <p>ข้อมูลตัวเร่ง: <a href="https://catalystedgescanner.com" target="_blank" rel="noopener">Catalyst Edge</a> (CC BY 4.0) นำมาแปลงเป็นคะแนน 0–15</p>
 <details><summary>สูตรคะแนน</summary><ul>
-<li><b>ธีม 20:</b> ใช้ Industry เป็นธีม: (ค่าเฉลี่ย Percentile/99 ×10 + สัดส่วนหุ้นที่ Percentile ≥ 80 ×10) × min(จำนวนหุ้น, 3)/3</li>
+<li><b>ธีม 20:</b> ใช้ Industry หรือธีมที่กำหนดเอง: [ความแข็งแกร่ง 14 = (ค่าเฉลี่ย Percentile/99 ×10 + สัดส่วนหุ้นที่ Percentile ≥ 80 ×10) ×0.7] + [ความเร่ง 6 = ค่าเฉลี่ยที่ RS ดีขึ้นจาก 1 เดือนก่อน /15 ×6 อยู่ระหว่าง 0–6] แล้ว × min(จำนวนหุ้น, 3)/3</li>
 <li><b>RS 20:</b> Percentile/99 × 20</li>
 <li><b>โมเมนตัม 15 (ค่าแทน):</b> RS Percentile สูงสุดระหว่างปัจจุบันกับ 1, 3, 6 เดือนก่อน /99 × 15</li>
 <li><b>ตัวเร่ง 15:</b> คะแนน convergence จาก Catalyst Edge ÷ 100 × 15 (ต่ำสุด 0) เครื่องหมาย – คือไม่มีข้อมูล ถ้าคุณให้คะแนนเองจะใช้ของคุณแทน ไม่มีข้อมูลได้ 0</li>
 <li><b>ราคา 20 (ค่าแทน):</b> 20 × (1 − ระยะห่างจากจุดสูง 52 สัปดาห์ / 25%) ต่ำสุด 0</li>
 <li><b>วอลุ่ม 10 (ค่าแทน):</b> วอลุ่มเฉลี่ย 10 วัน ÷ 50 วัน ได้ 10 เมื่อ ≤0.6 ลดจนเป็น 0 เมื่อ ≥1.2</li>
 </ul><p>เกรด: A ≥80, B ≥65, C ≥50, ต่ำกว่านั้น D</p></details>
-<details><summary>อันดับธีม 15 อันดับแรก</summary><ol id="themes"></ol></details>
+<details open><summary>แผนที่ธีมและอันดับ</summary>
+<p><label>เรียงตาม <select id="order"><option value="1">แรงขึ้นใน 1 เดือน</option><option value="0">แข็งแกร่งที่สุด</option></select></label></p>
+<svg id="map" viewBox="0 0 360 260" role="img" aria-label="แผนที่ธีม แนวนอนคือความแข็งแกร่ง แนวตั้งคือการเปลี่ยนแปลงใน 1 เดือน" style="width:100%;height:auto"></svg>
+<p>ขวา = RS เฉลี่ยสูง, บน = RS ดีขึ้นจาก 1 เดือนก่อน ตัวเลขบนจุดตรงกับอันดับ แตะชื่อธีมเพื่อดูหุ้น</p>
+<ol id="themes"></ol></details>
 <p><label>แสดงธีม <select id="pick"></select></label></p>
 <p>แตะชื่อหุ้นเพื่อดูกราฟ</p>
 <section id="chartbox" hidden><p><b id="chartname"></b> <button id="close">ปิดกราฟ</button></p><div id="chart" style="height:420px;margin-bottom:12px"></div></section>
@@ -68,10 +75,14 @@ function run(){
   const num=(r,k)=>String(r[k]??"").trim()===""?NaN:Number(r[k]);
   const cats=new Map($("cat").value.split("\n").map(l=>l.split("=").map(s=>s.trim())).filter(a=>a[1]).map(a=>[a[0].toUpperCase(),clamp(+a[1]/15)*15||0]));
   try{localStorage.setItem("g50cat",$("cat").value)}catch(e){}
-  const th=new Map();data.forEach(r=>{const p=num(r,"Percentile");if(r.Industry&&p>=0){if(!th.has(r.Industry))th.set(r.Industry,[]);th.get(r.Industry).push(p)}});
-  const ts=new Map([...th].map(([t,a])=>[t,(a.reduce((x,y)=>x+y,0)/a.length/99*10+a.filter(x=>x>=80).length/a.length*10)*Math.min(a.length,3)/3]));
+  try{localStorage.setItem("g50themes2",$("mine").value)}catch(e){}
+  const own=new Map();$("mine").value.split("\n").forEach(l=>{const[t,list]=l.split("=");if(list&&t.trim())list.split(",").forEach(s=>own.set(s.trim().toUpperCase(),t.trim()))});
+  const rows=data.map(r=>{const t=own.get(String(r.Ticker).toUpperCase());return t?{...r,Industry:t}:r});
+  const th=new Map();rows.forEach(r=>{const p=num(r,"Percentile");if(r.Industry&&p>=0){if(!th.has(r.Industry))th.set(r.Industry,[]);th.get(r.Industry).push(p)}});
+  const dl=new Map();rows.forEach(r=>{const d=num(r,"Percentile")-num(r,"1M_RS_Percentile");if(th.has(r.Industry)&&Number.isFinite(d)){if(!dl.has(r.Industry))dl.set(r.Industry,[]);dl.get(r.Industry).push(d)}});
+  const ts=new Map([...th].map(([t,a])=>{const d=dl.get(t)||[],acc=d.length?d.reduce((x,y)=>x+y,0)/d.length:0;return[t,((a.reduce((x,y)=>x+y,0)/a.length/99*10+a.filter(x=>x>=80).length/a.length*10)*.7+clamp(acc/15)*6)*Math.min(a.length,3)/3]}));
   const out=[];let skip=0;
-  for(const r of data){
+  for(const r of rows){
     const p=num(r,"Percentile"),price=num(r,"Price"),off=Math.abs(num(r,"PctFrom52WkHigh")),a=num(r,"AvgVol10"),b=num(r,"AvgVol50");
     if(![p,price,off,a,b].every(Number.isFinite)||!(b>0)||!ts.has(r.Industry)){skip++;continue}
     if($("liq").checked&&(price<10||b<4e5))continue;
@@ -82,7 +93,11 @@ function run(){
   const sel=ts.has($("pick").value)?$("pick").value:"";
   $("pick").innerHTML='<option value="">ทั้งหมด</option>'+[...ts.keys()].sort().map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join("");
   $("pick").value=sel;
-  $("themes").innerHTML=[...ts].sort((x,y)=>y[1]-x[1]).slice(0,15).map(([t,s])=>`<li>${esc(t)}: ${s.toFixed(1)}/20 (${th.get(t).length} ตัว)</li>`).join("");
+  const stat=[...th].filter(([t,a])=>a.length>=3).map(([t,a])=>{const d=rows.filter(r=>r.Industry===t).map(r=>num(r,"Percentile")-num(r,"1M_RS_Percentile")).filter(Number.isFinite);return{t,n:a.length,x:a.reduce((p,q)=>p+q,0)/a.length,y:d.length?d.reduce((p,q)=>p+q,0)/d.length:0}});
+  const top=stat.sort((p,q)=>$("order").value==="1"?q.y-p.y:q.x-p.x).slice(0,15);
+  const m=Math.max(5,...stat.map(s=>Math.abs(s.y))),X=v=>20+v/99*320,Y=v=>130-v/m*115;
+  $("map").innerHTML=`<path d="M20 130H340M${X(50)} 10V250" stroke="var(--line)"/>`+stat.map(s=>`<circle cx="${X(s.x)}" cy="${Y(s.y)}" r="3" fill="var(--${s.y>=0?"good":"bad"})" opacity=".35"/>`).join("")+top.map((s,i)=>`<circle cx="${X(s.x)}" cy="${Y(s.y)}" r="8" fill="var(--accent)"/><text x="${X(s.x)}" y="${Y(s.y)+3}" text-anchor="middle" font-size="8" fill="var(--card)">${i+1}</text>`).join("");
+  $("themes").innerHTML=top.map(s=>`<li><button data-t="${esc(s.t)}">${esc(s.t)}</button> RS ${s.x.toFixed(0)}, ${s.y>=0?"+":""}${s.y.toFixed(1)} (${s.n} ตัว)</li>`).join("");
   $("t").innerHTML=out.filter(o=>!sel||o.th===sel).slice(0,50).map((o,i)=>{const[g,k]=o.c>=80?["A","g"]:o.c>=65?["B","g"]:o.c>=50?["C","m"]:["D","b"];return`<tr><td>${i+1}</td><td><button data-s="${esc(o.s)}">${esc(o.s)}</button></td><td class="${k}">${o.c.toFixed(1)}</td><td class="${k}">${g}</td>${o.v.map((x,k)=>`<td>${k===3&&o.none?"–":x.toFixed(1)}</td>`).join("")}<td>${esc(o.th)}</td></tr>`}).join("");
   $("src").textContent=`${label} (ผ่านเกณฑ์ ${out.length} ตัว, ข้อมูลไม่ครบ ${skip} ตัว)`;
 }
@@ -118,7 +133,9 @@ $("t").onclick=e=>{const s=e.target.dataset.s;if(!s)return;
   j.onerror=()=>{$("chart").textContent="โหลดกราฟไม่สำเร็จ ลองแตะชื่อหุ้นอีกครั้ง"};
   box.appendChild(j);$("chart").replaceChildren(box);$("chartbox").scrollIntoView()};
 $("close").onclick=()=>{$("chartbox").hidden=true;$("chart").replaceChildren()};
-["liq","cat","pick"].forEach(i=>$(i).onchange=run);run();auto();loadSec();
+try{const m=localStorage.getItem("g50themes2");if(m!==null)$("mine").value=m}catch(e){}
+$("themes").onclick=e=>{const t=e.target.dataset.t;if(!t)return;$("pick").value=t;run();$("t").closest(".wrap").scrollIntoView()};
+["order","mine","liq","cat","pick"].forEach(i=>$(i).onchange=run);run();auto();loadSec();
 </script>
 </body>
 </html>
