@@ -41,7 +41,7 @@ th:nth-child(2),td:nth-child(2){text-align:left;position:sticky;left:0;backgroun
 Quantum Computing=IONQ,RGTI,QBTS,QUBT
 Post-Quantum Cryptography=LAES,ARQQ,BTQ</textarea></details>
 <p id="secmsg" role="status"></p>
-<p>ข้อมูลตัวเร่ง: <a href="https://catalystedgescanner.com" target="_blank" rel="noopener">Catalyst Edge</a> (CC BY 4.0) นำมาแปลงเป็นคะแนน 0–15</p>
+<p>ข้อมูลตัวเร่ง: <a href="https://catalystedgescanner.com" target="_blank" rel="noopener">Catalyst Edge</a> (CC BY 4.0) นำมาแปลงเป็นคะแนน 0–15 · ข้อมูลต้นทาง: catalystedgepro-wq/sec-catalyst-data</p>\n<p>ข้อมูลราคาและ SMA รายวันสร้างโดย GitHub Actions จาก Yahoo Finance chart data; หากยังไม่มีไฟล์ จะใช้สูตรค่าแทนเดิม</p>
 <details><summary>สูตรคะแนน</summary><ul>
 <li><b>ธีม 20:</b> ใช้ Industry หรือธีมที่กำหนดเอง: [ความแข็งแกร่ง 14 = (ค่าเฉลี่ย Percentile/99 ×10 + สัดส่วนหุ้นที่ Percentile ≥ 80 ×10) ×0.7] + [ความเร่ง 6 = ค่าเฉลี่ยที่ RS ดีขึ้นจาก 1 เดือนก่อน /15 ×6 อยู่ระหว่าง 0–6] แล้ว × min(จำนวนหุ้น, 3)/3</li>
 <li><b>RS 20:</b> Percentile/99 × 20</li>
@@ -69,6 +69,9 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 const split=l=>{const o=[""];let q=false;for(const c of l){if(c==='"')q=!q;else if(c===","&&!q)o.push("");else o[o.length-1]+=c}return o};
 const demo=Array.from({length:40},(_,i)=>({Ticker:"DEMO"+(i+1),Industry:["Semiconductors","Biotechnology","Aerospace & Defense","Software"][i%4],Percentile:99-i*2,"1M_RS_Percentile":(i*37)%100,"3M_RS_Percentile":(i*53)%100,"6M_RS_Percentile":(i*71)%100,Price:12+i*3,PctFrom52WkHigh:-(i*7%30),AvgVol10:500000+(i*91%7)*90000,AvgVol50:800000}));
 const sec=new Map();
+const technical=new Map();
+const themeHistory=new Map();
+let technicalLabel="ยังไม่มีข้อมูลเทคนิคล่าสุด";
 let data=demo,label="ข้อมูลที่เห็นเป็นข้อมูลสมมติ (DEMO) เลือกไฟล์เพื่อใช้ข้อมูลจริง";
 try{$("cat").value=localStorage.getItem("g50cat")||""}catch(e){}
 function run(){
@@ -87,7 +90,10 @@ function run(){
     if(![p,price,off,a,b].every(Number.isFinite)||!(b>0)||!ts.has(r.Industry)){skip++;continue}
     if($("liq").checked&&(price<10||b<4e5))continue;
     const mo=Math.max(p,...["1M","3M","6M"].map(m=>num(r,m+"_RS_Percentile")).filter(Number.isFinite));
-    const v=[ts.get(r.Industry),p/99*20,mo/99*15,cats.get(r.Ticker.toUpperCase())??sec.get(r.Ticker.toUpperCase())??0,20*clamp(1-off/25),10*clamp((1.2-a/b)/.6)];
+    const z=technical.get(String(r.Ticker).trim().toUpperCase());
+    const priceScore=z&&Number.isFinite(Number(z.price_score))?clamp(Number(z.price_score)/20)*20:20*clamp(1-off/25);
+    const volumeScore=z&&Number.isFinite(Number(z.volume_score))?clamp(Number(z.volume_score)/10)*10:10*clamp((1.2-a/b)/.6);
+    const v=[ts.get(r.Industry),p/99*20,mo/99*15,cats.get(r.Ticker.toUpperCase())??sec.get(r.Ticker.toUpperCase())??0,priceScore,volumeScore];
     out.push({s:r.Ticker,none:!cats.has(r.Ticker.toUpperCase())&&!sec.has(r.Ticker.toUpperCase()),th:r.Industry,v,c:v.reduce((x,y)=>x+y,0)})}
   out.sort((x,y)=>y.c-x.c);
   const sel=ts.has($("pick").value)?$("pick").value:"";
@@ -97,9 +103,9 @@ function run(){
   const top=stat.sort((p,q)=>$("order").value==="1"?q.y-p.y:q.x-p.x).slice(0,15);
   const m=Math.max(5,...stat.map(s=>Math.abs(s.y))),X=v=>20+v/99*320,Y=v=>130-v/m*115;
   $("map").innerHTML=`<path d="M20 130H340M${X(50)} 10V250" stroke="var(--line)"/>`+stat.map(s=>`<circle cx="${X(s.x)}" cy="${Y(s.y)}" r="3" fill="var(--${s.y>=0?"good":"bad"})" opacity=".35"/>`).join("")+top.map((s,i)=>`<circle cx="${X(s.x)}" cy="${Y(s.y)}" r="8" fill="var(--accent)"/><text x="${X(s.x)}" y="${Y(s.y)+3}" text-anchor="middle" font-size="8" fill="var(--card)">${i+1}</text>`).join("");
-  $("themes").innerHTML=top.map(s=>`<li><button data-t="${esc(s.t)}">${esc(s.t)}</button> RS ${s.x.toFixed(0)}, ${s.y>=0?"+":""}${s.y.toFixed(1)} (${s.n} ตัว)</li>`).join("");
+  $("themes").innerHTML=top.map(s=>{const h=themeHistory.get(s.t)||{};const d=h.day==null?"—":(h.day>0?"+":"")+h.day;const w=h.week==null?"—":(h.week>0?"+":"")+h.week;return `<li><button data-t="${esc(s.t)}">${esc(s.t)}</button> RS ${s.x.toFixed(0)}, ${s.y>=0?"+":""}${s.y.toFixed(1)} (${s.n} ตัว) · 1D ${d} · 1W ${w}</li>`}).join("");
   $("t").innerHTML=out.filter(o=>!sel||o.th===sel).slice(0,50).map((o,i)=>{const[g,k]=o.c>=80?["A","g"]:o.c>=65?["B","g"]:o.c>=50?["C","m"]:["D","b"];return`<tr><td>${i+1}</td><td><button data-s="${esc(o.s)}">${esc(o.s)}</button></td><td class="${k}">${o.c.toFixed(1)}</td><td class="${k}">${g}</td>${o.v.map((x,k)=>`<td>${k===3&&o.none?"–":x.toFixed(1)}</td>`).join("")}<td>${esc(o.th)}</td></tr>`}).join("");
-  $("src").textContent=`${label} (ผ่านเกณฑ์ ${out.length} ตัว, ข้อมูลไม่ครบ ${skip} ตัว)`;
+  $("src").textContent=`${label} (ผ่านเกณฑ์ ${out.length} ตัว, ข้อมูลไม่ครบ ${skip} ตัว) · ${technicalLabel}`;
 }
 function load(text,from){
   const lines=text.replace(/^\uFEFF/,"").split(/\r?\n/).filter(l=>l.trim());
@@ -118,6 +124,41 @@ async function loadSec(){
     for(const l of lines.slice(1)){const c=split(l),x=Number(c[s]);if(c[t]&&Number.isFinite(x))sec.set(c[t].trim().toUpperCase(),clamp(x/100)*15)}
     $("secmsg").textContent=`โหลดคะแนน Catalyst แล้ว ${sec.size} ตัว คะแนนมากกว่า 0 มี ${[...sec.values()].filter(v=>v>0).length} ตัว สูงสุด ${[...sec.values()].reduce((a,b)=>Math.max(a,b),0).toFixed(1)}/15`;run()}
   catch(x){$("secmsg").textContent="โหลดคะแนน SEC ไม่สำเร็จ ตัวเร่งจะใช้เฉพาะคะแนนที่คุณใส่เอง"}}
+async function loadThemeHistory(){
+  try{
+    const r=await fetch("./data/theme_history.json",{cache:"no-cache"});
+    if(!r.ok)throw new Error("ยังไม่มีประวัติธีม");
+    const history=await r.json();
+    if(!Array.isArray(history)||history.length<2)throw new Error("ประวัติยังไม่พอ");
+    const rankMap=item=>new Map((item.themes||[]).map((x,i)=>[x.theme,i+1]));
+    const latest=history[history.length-1],day=history[history.length-2];
+    const week=history[Math.max(0,history.length-6)];
+    const now=rankMap(latest),d=rankMap(day),w=rankMap(week);
+    themeHistory.clear();
+    now.forEach((rank,name)=>{
+      themeHistory.set(name,{
+        day:d.has(name)?d.get(name)-rank:null,
+        week:w.has(name)?w.get(name)-rank:null
+      });
+    });
+    run();
+  }catch(e){themeHistory.clear();run();}
+}
+async function loadTechnical(){
+  try{
+    const r=await fetch("./data/latest_technicals.json",{cache:"no-cache"});
+    if(!r.ok)throw new Error("ไม่พบไฟล์ข้อมูลเทคนิคล่าสุด");
+    const j=await r.json(),items=j.stocks||{};
+    technical.clear();
+    Object.entries(items).forEach(([ticker,v])=>technical.set(ticker.toUpperCase(),v));
+    technicalLabel=`ข้อมูลราคา/SMA จาก GitHub Actions ณ ${j.asof||"ไม่ระบุวันที่"} (${technical.size} ตัว)`;
+    run();
+  }catch(e){
+    technical.clear();
+    technicalLabel="ยังไม่มีข้อมูลเทคนิคล่าสุด ใช้สูตรค่าแทน";
+    run();
+  }
+}
 $("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;picked=true;try{load(await f.text(),`จากไฟล์ ${f.name}`)}catch(x){$("src").textContent="อ่านไฟล์ไม่ได้ ลองเลือกใหม่อีกครั้ง"}};
 async function auto(){
   $("src").textContent="กำลังโหลดข้อมูลล่าสุด…";
@@ -135,7 +176,7 @@ $("t").onclick=e=>{const s=e.target.dataset.s;if(!s)return;
 $("close").onclick=()=>{$("chartbox").hidden=true;$("chart").replaceChildren()};
 try{const m=localStorage.getItem("g50themes2");if(m!==null)$("mine").value=m}catch(e){}
 $("themes").onclick=e=>{const t=e.target.dataset.t;if(!t)return;$("pick").value=t;run();$("t").closest(".wrap").scrollIntoView()};
-["order","mine","liq","cat","pick"].forEach(i=>$(i).onchange=run);run();auto();loadSec();
+["order","mine","liq","cat","pick"].forEach(i=>$(i).onchange=run);run();auto();loadSec();loadTechnical();loadThemeHistory();
 </script>
 </body>
 </html>
