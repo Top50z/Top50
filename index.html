@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>คัดเกรดหุ้น 50</title>
+<meta name="claude:search" content="แอปคัดเกรดและจัดอันดับหุ้น 50 อันดับแรกจากข้อมูล CSV ที่ผู้ใช้วางเอง ด้วยระบบ 100 คะแนน 6 ด้าน พร้อมเปิดเผยสูตร A stock screener and rating table in Thai, similar to a growth-stock top 50 list.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--card:#fff;--ink:#142a3d;--mute:#5b6e7e;--line:#d5dee5;--accent:#1457c9;--good:#0b7a53;--mid:#9a6700;--bad:#b3362c;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1b26;--card:#172736;--ink:#e6eef5;--mute:#9db0c0;--line:#2c4154;--accent:#78a9ff;--good:#4cc99a;--mid:#e0b04a;--bad:#ff8a7e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1b26;--card:#172736;--ink:#e6eef5;--mute:#9db0c0;--line:#2c4154;--accent:#78a9ff;--good:#4cc99a;--mid:#e0b04a;--bad:#ff8a7e;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "IBM Plex Sans Thai",sans-serif}
+main{max-width:860px;margin:auto;padding:16px}
+h1{font-size:28px;margin:0}
+p{color:var(--mute);margin:4px 0 12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+li{margin-bottom:4px}
+textarea{width:100%;height:150px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font:12px monospace;padding:8px}
+button{background:var(--accent);color:var(--card);border:0;border-radius:6px;padding:8px 14px;font:600 14px inherit;cursor:pointer}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;white-space:nowrap}
+th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th{color:var(--mute);font-size:13px}
+th:nth-child(2),td:nth-child(2){text-align:left;position:sticky;left:0;background:var(--card)}
+.g{font-weight:700;color:var(--good)}.m{color:var(--mid)}.b{color:var(--bad)}
+#msg{color:var(--bad)}
+</style>
+</head>
+<body>
+<main>
+<h1>คัดเกรดหุ้น 50</h1>
+<p id="src" role="status"></p>
+<p><a href="https://github.com/lssee003/relative-strength/blob/main/output/rs_stocks.csv" target="_blank" rel="noopener">แหล่งข้อมูล: rs_stocks.csv บน GitHub</a></p>
+<p><label>หรือเลือกไฟล์เอง <input type="file" id="file" accept=".csv,text/csv"></label></p>
+<p><label><input type="checkbox" id="liq" checked> เฉพาะราคา ≥ $10 และวอลุ่มเฉลี่ย 50 วัน ≥ 400,000</label></p>
+<details><summary>ให้คะแนนตัวเร่งเอง (0–15)</summary><p>บรรทัดละหนึ่งตัว เช่น NVDA=12</p><textarea id="cat" aria-label="คะแนนตัวเร่ง"></textarea></details>
+<details><summary>สูตรคะแนน</summary><ul>
+<li><b>ธีม 20:</b> ใช้ Industry เป็นธีม: (ค่าเฉลี่ย Percentile/99 ×10 + สัดส่วนหุ้นที่ Percentile ≥ 80 ×10) × min(จำนวนหุ้น, 3)/3</li>
+<li><b>RS 20:</b> Percentile/99 × 20</li>
+<li><b>โมเมนตัม 15 (ค่าแทน):</b> RS Percentile สูงสุดระหว่างปัจจุบันกับ 1, 3, 6 เดือนก่อน /99 × 15</li>
+<li><b>ตัวเร่ง 15:</b> คุณให้เอง ถ้าไม่ใส่ได้ 0</li>
+<li><b>ราคา 20 (ค่าแทน):</b> 20 × (1 − ระยะห่างจากจุดสูง 52 สัปดาห์ / 25%) ต่ำสุด 0</li>
+<li><b>วอลุ่ม 10 (ค่าแทน):</b> วอลุ่มเฉลี่ย 10 วัน ÷ 50 วัน ได้ 10 เมื่อ ≤0.6 ลดจนเป็น 0 เมื่อ ≥1.2</li>
+</ul><p>เกรด: A ≥80, B ≥65, C ≥50, ต่ำกว่านั้น D</p></details>
+<details><summary>อันดับธีม 15 อันดับแรก</summary><ol id="themes"></ol></details>
+<p><label>แสดงธีม <select id="pick"></select></label></p>
+<div class="wrap"><table><thead><tr><th>#</th><th>หุ้น</th><th>รวม</th><th>เกรด</th><th>ธีม/20</th><th>RS/20</th><th>โมเมนตัม/15</th><th>ตัวเร่ง/15</th><th>ราคา/20</th><th>วอลุ่ม/10</th><th>ธีม</th></tr></thead><tbody id="t"></tbody></table></div>
+<p>ข้อมูล RS จากโครงการ lssee003/relative-strength เป็นการคำนวณเลียนแบบ ไม่ใช่ของ IBD และไม่ใช่คำแนะนำการลงทุน</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const need=["Ticker","Industry","Percentile","1M_RS_Percentile","3M_RS_Percentile","6M_RS_Percentile","Price","PctFrom52WkHigh","AvgVol10","AvgVol50"];
+const clamp=x=>Math.max(0,Math.min(1,x));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+const split=l=>{const o=[""];let q=false;for(const c of l){if(c==='"')q=!q;else if(c===","&&!q)o.push("");else o[o.length-1]+=c}return o};
+const demo=Array.from({length:40},(_,i)=>({Ticker:"DEMO"+(i+1),Industry:["Semiconductors","Biotechnology","Aerospace & Defense","Software"][i%4],Percentile:99-i*2,"1M_RS_Percentile":(i*37)%100,"3M_RS_Percentile":(i*53)%100,"6M_RS_Percentile":(i*71)%100,Price:12+i*3,PctFrom52WkHigh:-(i*7%30),AvgVol10:500000+(i*91%7)*90000,AvgVol50:800000}));
+let data=demo,label="ข้อมูลที่เห็นเป็นข้อมูลสมมติ (DEMO) เลือกไฟล์เพื่อใช้ข้อมูลจริง";
+try{$("cat").value=localStorage.getItem("g50cat")||""}catch(e){}
+function run(){
+  const num=(r,k)=>String(r[k]??"").trim()===""?NaN:Number(r[k]);
+  const cats=new Map($("cat").value.split("\n").map(l=>l.split("=").map(s=>s.trim())).filter(a=>a[1]).map(a=>[a[0].toUpperCase(),clamp(+a[1]/15)*15||0]));
+  try{localStorage.setItem("g50cat",$("cat").value)}catch(e){}
+  const th=new Map();data.forEach(r=>{const p=num(r,"Percentile");if(r.Industry&&p>=0){if(!th.has(r.Industry))th.set(r.Industry,[]);th.get(r.Industry).push(p)}});
+  const ts=new Map([...th].map(([t,a])=>[t,(a.reduce((x,y)=>x+y,0)/a.length/99*10+a.filter(x=>x>=80).length/a.length*10)*Math.min(a.length,3)/3]));
+  const out=[];let skip=0;
+  for(const r of data){
+    const p=num(r,"Percentile"),price=num(r,"Price"),off=Math.abs(num(r,"PctFrom52WkHigh")),a=num(r,"AvgVol10"),b=num(r,"AvgVol50");
+    if(![p,price,off,a,b].every(Number.isFinite)||!(b>0)||!ts.has(r.Industry)){skip++;continue}
+    if($("liq").checked&&(price<10||b<4e5))continue;
+    const mo=Math.max(p,...["1M","3M","6M"].map(m=>num(r,m+"_RS_Percentile")).filter(Number.isFinite));
+    const v=[ts.get(r.Industry),p/99*20,mo/99*15,cats.get(r.Ticker.toUpperCase())||0,20*clamp(1-off/25),10*clamp((1.2-a/b)/.6)];
+    out.push({s:r.Ticker,th:r.Industry,v,c:v.reduce((x,y)=>x+y,0)})}
+  out.sort((x,y)=>y.c-x.c);
+  const sel=ts.has($("pick").value)?$("pick").value:"";
+  $("pick").innerHTML='<option value="">ทั้งหมด</option>'+[...ts.keys()].sort().map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join("");
+  $("pick").value=sel;
+  $("themes").innerHTML=[...ts].sort((x,y)=>y[1]-x[1]).slice(0,15).map(([t,s])=>`<li>${esc(t)}: ${s.toFixed(1)}/20 (${th.get(t).length} ตัว)</li>`).join("");
+  $("t").innerHTML=out.filter(o=>!sel||o.th===sel).slice(0,50).map((o,i)=>{const[g,k]=o.c>=80?["A","g"]:o.c>=65?["B","g"]:o.c>=50?["C","m"]:["D","b"];return`<tr><td>${i+1}</td><td><b>${esc(o.s)}</b></td><td class="${k}">${o.c.toFixed(1)}</td><td class="${k}">${g}</td>${o.v.map(x=>`<td>${x.toFixed(1)}</td>`).join("")}<td>${esc(o.th)}</td></tr>`}).join("");
+  $("src").textContent=`${label} (ผ่านเกณฑ์ ${out.length} ตัว, ข้อมูลไม่ครบ ${skip} ตัว)`;
+}
+function load(text,from){
+  const lines=text.replace(/^\uFEFF/,"").split(/\r?\n/).filter(l=>l.trim());
+  const cols=split(lines[0]||"").map(s=>s.trim()),miss=need.filter(n=>!cols.includes(n));
+  if(miss.length){$("src").textContent="ไฟล์นี้ขาดคอลัมน์: "+miss.join(", ")+" ยังแสดงข้อมูลเดิมอยู่";return}
+  data=lines.slice(1).map(l=>{const c=split(l);return Object.fromEntries(cols.map((k,i)=>[k,c[i]??""]))});
+  label=from;run()}
+let picked=false;
+$("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;picked=true;try{load(await f.text(),`จากไฟล์ ${f.name}`)}catch(x){$("src").textContent="อ่านไฟล์ไม่ได้ ลองเลือกใหม่อีกครั้ง"}};
+async function auto(){
+  $("src").textContent="กำลังโหลดข้อมูลล่าสุด…";
+  try{const r=await fetch("https://raw.githubusercontent.com/lssee003/relative-strength/main/output/rs_stocks.csv",{cache:"no-cache"});
+    if(!r.ok)throw 0;const t=await r.text();if(!picked)load(t,`ข้อมูลจาก GitHub โหลดเมื่อ ${new Date().toLocaleString("th-TH")}`)}
+  catch(x){if(!picked){run();$("src").textContent="โหลดอัตโนมัติไม่สำเร็จ ตัวเลขที่เห็นเป็นข้อมูลสมมติ ลองรีเฟรช หรือเลือกไฟล์ CSV เอง"}}}
+["liq","cat","pick"].forEach(i=>$(i).onchange=run);run();auto();
+</script>
+</body>
+</html>
