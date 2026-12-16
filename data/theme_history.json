@@ -2038,5 +2038,1025 @@
         "score": 0.57
       }
     ]
+  },
+  {
+    "asof": "2026-12-16",
+    "themes": [
+      {
+        "theme": "REIT - Healthcare Facilities",
+        "count": 18,
+        "avg_rs": 70.61,
+        "change_1m": 12.5,
+        "score": 13.88
+      },
+      {
+        "theme": "Discount Stores",
+        "count": 9,
+        "avg_rs": 86.22,
+        "change_1m": 5.22,
+        "score": 13.63
+      },
+      {
+        "theme": "REIT - Hotel & Motel",
+        "count": 14,
+        "avg_rs": 79.07,
+        "change_1m": 1.57,
+        "score": 11.72
+      },
+      {
+        "theme": "Lodging",
+        "count": 11,
+        "avg_rs": 75.91,
+        "change_1m": 1.0,
+        "score": 10.22
+      },
+      {
+        "theme": "Utilities - Diversified",
+        "count": 5,
+        "avg_rs": 69.2,
+        "change_1m": 9.8,
+        "score": 10.21
+      },
+      {
+        "theme": "Household & Personal Products",
+        "count": 29,
+        "avg_rs": 71.86,
+        "change_1m": 1.76,
+        "score": 10.13
+      },
+      {
+        "theme": "Electronics & Computer Distribution",
+        "count": 9,
+        "avg_rs": 79.11,
+        "change_1m": 1.56,
+        "score": 10.1
+      },
+      {
+        "theme": "Utilities - Regulated Water",
+        "count": 12,
+        "avg_rs": 65.83,
+        "change_1m": 6.25,
+        "score": 10.07
+      },
+      {
+        "theme": "Rental & Leasing Services",
+        "count": 18,
+        "avg_rs": 67.83,
+        "change_1m": 4.39,
+        "score": 10.05
+      },
+      {
+        "theme": "Travel Services",
+        "count": 17,
+        "avg_rs": 60.0,
+        "change_1m": 6.18,
+        "score": 10.01
+      },
+      {
+        "theme": "REIT - Office",
+        "count": 20,
+        "avg_rs": 62.0,
+        "change_1m": 9.7,
+        "score": 10.01
+      },
+      {
+        "theme": "Airlines",
+        "count": 18,
+        "avg_rs": 59.67,
+        "change_1m": 7.11,
+        "score": 9.79
+      },
+      {
+        "theme": "Entertainment",
+        "count": 45,
+        "avg_rs": 62.78,
+        "change_1m": 3.51,
+        "score": 9.73
+      },
+      {
+        "theme": "Restaurants",
+        "count": 51,
+        "avg_rs": 62.63,
+        "change_1m": 4.9,
+        "score": 9.68
+      },
+      {
+        "theme": "Building Products & Equipment",
+        "count": 38,
+        "avg_rs": 51.32,
+        "change_1m": 9.53,
+        "score": 9.28
+      },
+      {
+        "theme": "Security & Protection Services",
+        "count": 21,
+        "avg_rs": 50.52,
+        "change_1m": 6.14,
+        "score": 9.03
+      },
+      {
+        "theme": "Insurance Brokers",
+        "count": 23,
+        "avg_rs": 63.22,
+        "change_1m": 2.96,
+        "score": 9.0
+      },
+      {
+        "theme": "Medical Distribution",
+        "count": 9,
+        "avg_rs": 54.11,
+        "change_1m": 4.89,
+        "score": 8.89
+      },
+      {
+        "theme": "Utilities - Renewable",
+        "count": 17,
+        "avg_rs": 43.06,
+        "change_1m": 12.53,
+        "score": 8.88
+      },
+      {
+        "theme": "Diagnostics & Research",
+        "count": 43,
+        "avg_rs": 65.19,
+        "change_1m": -0.63,
+        "score": 8.84
+      },
+      {
+        "theme": "Healthcare Plans",
+        "count": 11,
+        "avg_rs": 69.64,
+        "change_1m": -10.18,
+        "score": 8.74
+      },
+      {
+        "theme": "Financial Data & Stock Exchanges",
+        "count": 15,
+        "avg_rs": 68.67,
+        "change_1m": -1.27,
+        "score": 8.59
+      },
+      {
+        "theme": "Shell Companies",
+        "count": 431,
+        "avg_rs": 68.28,
+        "change_1m": 8.72,
+        "score": 8.53
+      },
+      {
+        "theme": "REIT - Retail",
+        "count": 29,
+        "avg_rs": 66.0,
+        "change_1m": 6.45,
+        "score": 8.45
+      },
+      {
+        "theme": "Insurance - Property & Casualty",
+        "count": 45,
+        "avg_rs": 70.49,
+        "change_1m": -2.16,
+        "score": 8.41
+      },
+      {
+        "theme": "Consulting Services",
+        "count": 23,
+        "avg_rs": 59.13,
+        "change_1m": 3.57,
+        "score": 8.35
+      },
+      {
+        "theme": "REIT - Residential",
+        "count": 20,
+        "avg_rs": 56.65,
+        "change_1m": 8.15,
+        "score": 8.32
+      },
+      {
+        "theme": "Auto & Truck Dealerships",
+        "count": 23,
+        "avg_rs": 47.39,
+        "change_1m": 8.48,
+        "score": 8.26
+      },
+      {
+        "theme": "Industrial Distribution",
+        "count": 23,
+        "avg_rs": 62.09,
+        "change_1m": 1.61,
+        "score": 8.08
+      },
+      {
+        "theme": "Railroads",
+        "count": 12,
+        "avg_rs": 64.08,
+        "change_1m": -0.83,
+        "score": 8.03
+      },
+      {
+        "theme": "Beverages - Non-Alcoholic",
+        "count": 17,
+        "avg_rs": 60.94,
+        "change_1m": 1.06,
+        "score": 8.03
+      },
+      {
+        "theme": "Department Stores",
+        "count": 4,
+        "avg_rs": 62.75,
+        "change_1m": -16.0,
+        "score": 7.94
+      },
+      {
+        "theme": "Insurance - Reinsurance",
+        "count": 8,
+        "avg_rs": 61.0,
+        "change_1m": -5.38,
+        "score": 7.81
+      },
+      {
+        "theme": "Telecom Services",
+        "count": 56,
+        "avg_rs": 53.45,
+        "change_1m": 6.0,
+        "score": 7.8
+      },
+      {
+        "theme": "Oil & Gas Midstream",
+        "count": 60,
+        "avg_rs": 65.07,
+        "change_1m": 1.45,
+        "score": 7.75
+      },
+      {
+        "theme": "Marine Shipping",
+        "count": 37,
+        "avg_rs": 61.57,
+        "change_1m": -1.41,
+        "score": 7.57
+      },
+      {
+        "theme": "Medical Care Facilities",
+        "count": 48,
+        "avg_rs": 60.35,
+        "change_1m": -2.42,
+        "score": 7.48
+      },
+      {
+        "theme": "Drug Manufacturers - Specialty & Generic",
+        "count": 81,
+        "avg_rs": 50.12,
+        "change_1m": 3.52,
+        "score": 7.46
+      },
+      {
+        "theme": "Medical Instruments & Supplies",
+        "count": 49,
+        "avg_rs": 61.27,
+        "change_1m": -0.22,
+        "score": 7.33
+      },
+      {
+        "theme": "Staffing & Employment Services",
+        "count": 19,
+        "avg_rs": 60.58,
+        "change_1m": -1.05,
+        "score": 7.23
+      },
+      {
+        "theme": "Apparel Manufacturing",
+        "count": 23,
+        "avg_rs": 58.13,
+        "change_1m": -3.0,
+        "score": 7.15
+      },
+      {
+        "theme": "REIT - Industrial",
+        "count": 14,
+        "avg_rs": 65.43,
+        "change_1m": -0.43,
+        "score": 7.13
+      },
+      {
+        "theme": "Engineering & Construction",
+        "count": 50,
+        "avg_rs": 42.1,
+        "change_1m": 7.18,
+        "score": 7.11
+      },
+      {
+        "theme": "Drug Manufacturers - General",
+        "count": 20,
+        "avg_rs": 60.4,
+        "change_1m": -0.7,
+        "score": 7.07
+      },
+      {
+        "theme": "Packaging & Containers",
+        "count": 22,
+        "avg_rs": 58.14,
+        "change_1m": 2.41,
+        "score": 6.98
+      },
+      {
+        "theme": "Leisure",
+        "count": 30,
+        "avg_rs": 55.2,
+        "change_1m": 1.83,
+        "score": 6.97
+      },
+      {
+        "theme": "Advertising Agencies",
+        "count": 37,
+        "avg_rs": 48.92,
+        "change_1m": 2.97,
+        "score": 6.92
+      },
+      {
+        "theme": "Utilities - Regulated Electric",
+        "count": 42,
+        "avg_rs": 60.74,
+        "change_1m": 4.43,
+        "score": 6.9
+      },
+      {
+        "theme": "Oil & Gas Refining & Marketing",
+        "count": 18,
+        "avg_rs": 63.28,
+        "change_1m": -8.28,
+        "score": 6.81
+      },
+      {
+        "theme": "Footwear & Accessories",
+        "count": 14,
+        "avg_rs": 53.57,
+        "change_1m": -9.86,
+        "score": 6.79
+      },
+      {
+        "theme": "Publishing",
+        "count": 9,
+        "avg_rs": 62.33,
+        "change_1m": -2.67,
+        "score": 6.74
+      },
+      {
+        "theme": "Health Information Services",
+        "count": 41,
+        "avg_rs": 56.76,
+        "change_1m": -3.95,
+        "score": 6.57
+      },
+      {
+        "theme": "Aerospace & Defense",
+        "count": 96,
+        "avg_rs": 43.7,
+        "change_1m": 5.46,
+        "score": 6.51
+      },
+      {
+        "theme": "Furnishings, Fixtures & Appliances",
+        "count": 27,
+        "avg_rs": 58.67,
+        "change_1m": -7.41,
+        "score": 6.48
+      },
+      {
+        "theme": "Textile Manufacturing",
+        "count": 5,
+        "avg_rs": 49.4,
+        "change_1m": 0.2,
+        "score": 6.37
+      },
+      {
+        "theme": "Utilities - Regulated Gas",
+        "count": 14,
+        "avg_rs": 64.86,
+        "change_1m": 0.64,
+        "score": 6.34
+      },
+      {
+        "theme": "Specialty Business Services",
+        "count": 42,
+        "avg_rs": 56.5,
+        "change_1m": 0.31,
+        "score": 6.29
+      },
+      {
+        "theme": "Food Distribution",
+        "count": 11,
+        "avg_rs": 52.09,
+        "change_1m": -0.09,
+        "score": 6.23
+      },
+      {
+        "theme": "Consumer Electronics",
+        "count": 19,
+        "avg_rs": 37.05,
+        "change_1m": 3.47,
+        "score": 6.22
+      },
+      {
+        "theme": "Recreational Vehicles",
+        "count": 17,
+        "avg_rs": 39.76,
+        "change_1m": 7.35,
+        "score": 6.16
+      },
+      {
+        "theme": "Medical Devices",
+        "count": 136,
+        "avg_rs": 46.48,
+        "change_1m": 1.41,
+        "score": 5.91
+      },
+      {
+        "theme": "Tools & Accessories",
+        "count": 11,
+        "avg_rs": 56.64,
+        "change_1m": -1.64,
+        "score": 5.91
+      },
+      {
+        "theme": "Packaged Foods",
+        "count": 62,
+        "avg_rs": 43.18,
+        "change_1m": 3.39,
+        "score": 5.88
+      },
+      {
+        "theme": "Specialty Retail",
+        "count": 41,
+        "avg_rs": 50.63,
+        "change_1m": -5.29,
+        "score": 5.8
+      },
+      {
+        "theme": "Information Technology Services",
+        "count": 77,
+        "avg_rs": 48.47,
+        "change_1m": 0.71,
+        "score": 5.8
+      },
+      {
+        "theme": "Utilities - Independent Power Producers",
+        "count": 10,
+        "avg_rs": 37.9,
+        "change_1m": 4.3,
+        "score": 5.8
+      },
+      {
+        "theme": "Home Improvement Retail",
+        "count": 5,
+        "avg_rs": 53.2,
+        "change_1m": 5.0,
+        "score": 5.76
+      },
+      {
+        "theme": "Luxury Goods",
+        "count": 11,
+        "avg_rs": 53.27,
+        "change_1m": -5.64,
+        "score": 5.68
+      },
+      {
+        "theme": "Business Equipment & Supplies",
+        "count": 6,
+        "avg_rs": 43.17,
+        "change_1m": 0.5,
+        "score": 5.59
+      },
+      {
+        "theme": "Scientific & Technical Instruments",
+        "count": 33,
+        "avg_rs": 45.88,
+        "change_1m": 2.09,
+        "score": 5.57
+      },
+      {
+        "theme": "Real Estate - Diversified",
+        "count": 2,
+        "avg_rs": 68.5,
+        "change_1m": -7.5,
+        "score": 5.56
+      },
+      {
+        "theme": "Specialty Industrial Machinery",
+        "count": 73,
+        "avg_rs": 46.07,
+        "change_1m": 2.79,
+        "score": 5.53
+      },
+      {
+        "theme": "Software - Application",
+        "count": 220,
+        "avg_rs": 48.67,
+        "change_1m": -2.26,
+        "score": 5.51
+      },
+      {
+        "theme": "Software - Infrastructure",
+        "count": 172,
+        "avg_rs": 46.77,
+        "change_1m": -0.6,
+        "score": 5.5
+      },
+      {
+        "theme": "REIT - Diversified",
+        "count": 20,
+        "avg_rs": 45.2,
+        "change_1m": 4.0,
+        "score": 5.5
+      },
+      {
+        "theme": "Beverages - Brewers",
+        "count": 7,
+        "avg_rs": 63.43,
+        "change_1m": -0.71,
+        "score": 5.48
+      },
+      {
+        "theme": "Conglomerates",
+        "count": 29,
+        "avg_rs": 50.03,
+        "change_1m": -0.07,
+        "score": 5.47
+      },
+      {
+        "theme": "Mortgage Finance",
+        "count": 13,
+        "avg_rs": 30.62,
+        "change_1m": 6.92,
+        "score": 5.47
+      },
+      {
+        "theme": "Trucking",
+        "count": 17,
+        "avg_rs": 53.12,
+        "change_1m": -6.0,
+        "score": 5.4
+      },
+      {
+        "theme": "Steel",
+        "count": 21,
+        "avg_rs": 51.9,
+        "change_1m": -5.9,
+        "score": 5.34
+      },
+      {
+        "theme": "Metal Fabrication",
+        "count": 16,
+        "avg_rs": 49.62,
+        "change_1m": 2.31,
+        "score": 5.31
+      },
+      {
+        "theme": "Electronic Gaming & Multimedia",
+        "count": 21,
+        "avg_rs": 43.81,
+        "change_1m": 1.05,
+        "score": 5.18
+      },
+      {
+        "theme": "Biotechnology",
+        "count": 575,
+        "avg_rs": 39.7,
+        "change_1m": 1.98,
+        "score": 5.14
+      },
+      {
+        "theme": "Communication Equipment",
+        "count": 44,
+        "avg_rs": 46.43,
+        "change_1m": 0.39,
+        "score": 5.03
+      },
+      {
+        "theme": "Confectioners",
+        "count": 5,
+        "avg_rs": 43.2,
+        "change_1m": 4.8,
+        "score": 4.97
+      },
+      {
+        "theme": "Pharmaceutical Retailers",
+        "count": 5,
+        "avg_rs": 30.0,
+        "change_1m": 3.6,
+        "score": 4.96
+      },
+      {
+        "theme": "Computer Hardware",
+        "count": 43,
+        "avg_rs": 42.81,
+        "change_1m": 0.3,
+        "score": 4.94
+      },
+      {
+        "theme": "Education & Training Services",
+        "count": 44,
+        "avg_rs": 34.32,
+        "change_1m": 5.41,
+        "score": 4.91
+      },
+      {
+        "theme": "Insurance - Diversified",
+        "count": 10,
+        "avg_rs": 59.5,
+        "change_1m": -3.2,
+        "score": 4.91
+      },
+      {
+        "theme": "Specialty Chemicals",
+        "count": 61,
+        "avg_rs": 49.85,
+        "change_1m": -0.2,
+        "score": 4.9
+      },
+      {
+        "theme": "Building Materials",
+        "count": 17,
+        "avg_rs": 43.24,
+        "change_1m": 3.53,
+        "score": 4.88
+      },
+      {
+        "theme": "Semiconductors",
+        "count": 67,
+        "avg_rs": 47.96,
+        "change_1m": -3.96,
+        "score": 4.85
+      },
+      {
+        "theme": "REIT - Specialty",
+        "count": 21,
+        "avg_rs": 52.57,
+        "change_1m": 0.33,
+        "score": 4.85
+      },
+      {
+        "theme": "Residential Construction",
+        "count": 18,
+        "avg_rs": 46.11,
+        "change_1m": 0.72,
+        "score": 4.72
+      },
+      {
+        "theme": "Integrated Freight & Logistics",
+        "count": 32,
+        "avg_rs": 40.62,
+        "change_1m": 0.16,
+        "score": 4.68
+      },
+      {
+        "theme": "Asset Management",
+        "count": 484,
+        "avg_rs": 52.07,
+        "change_1m": 1.57,
+        "score": 4.6
+      },
+      {
+        "theme": "Lumber & Wood Production",
+        "count": 6,
+        "avg_rs": 48.17,
+        "change_1m": -1.5,
+        "score": 4.57
+      },
+      {
+        "theme": "Banks - Regional",
+        "count": 355,
+        "avg_rs": 55.47,
+        "change_1m": -13.52,
+        "score": 4.55
+      },
+      {
+        "theme": "Oil & Gas Integrated",
+        "count": 19,
+        "avg_rs": 53.74,
+        "change_1m": -8.05,
+        "score": 4.54
+      },
+      {
+        "theme": "Personal Services",
+        "count": 13,
+        "avg_rs": 40.31,
+        "change_1m": -1.46,
+        "score": 4.47
+      },
+      {
+        "theme": "REIT - Mortgage",
+        "count": 46,
+        "avg_rs": 36.2,
+        "change_1m": 4.7,
+        "score": 4.44
+      },
+      {
+        "theme": "Thermal Coal",
+        "count": 5,
+        "avg_rs": 42.6,
+        "change_1m": -6.8,
+        "score": 4.41
+      },
+      {
+        "theme": "Broadcasting",
+        "count": 15,
+        "avg_rs": 35.2,
+        "change_1m": -7.93,
+        "score": 4.36
+      },
+      {
+        "theme": "Resorts & Casinos",
+        "count": 17,
+        "avg_rs": 46.18,
+        "change_1m": 0.53,
+        "score": 4.3
+      },
+      {
+        "theme": "Oil & Gas E&P",
+        "count": 78,
+        "avg_rs": 47.94,
+        "change_1m": -10.99,
+        "score": 4.29
+      },
+      {
+        "theme": "Internet Content & Information",
+        "count": 71,
+        "avg_rs": 39.58,
+        "change_1m": 0.46,
+        "score": 4.27
+      },
+      {
+        "theme": "Waste Management",
+        "count": 21,
+        "avg_rs": 40.95,
+        "change_1m": -1.86,
+        "score": 4.23
+      },
+      {
+        "theme": "Coking Coal",
+        "count": 5,
+        "avg_rs": 38.0,
+        "change_1m": -2.0,
+        "score": 4.09
+      },
+      {
+        "theme": "Credit Services",
+        "count": 53,
+        "avg_rs": 43.26,
+        "change_1m": -0.47,
+        "score": 3.98
+      },
+      {
+        "theme": "Farm & Heavy Construction Machinery",
+        "count": 25,
+        "avg_rs": 43.4,
+        "change_1m": -6.24,
+        "score": 3.91
+      },
+      {
+        "theme": "Internet Retail",
+        "count": 39,
+        "avg_rs": 40.51,
+        "change_1m": 0.05,
+        "score": 3.78
+      },
+      {
+        "theme": "Financial Conglomerates",
+        "count": 8,
+        "avg_rs": 40.0,
+        "change_1m": -1.25,
+        "score": 3.7
+      },
+      {
+        "theme": "Tobacco",
+        "count": 11,
+        "avg_rs": 38.18,
+        "change_1m": 0.91,
+        "score": 3.7
+      },
+      {
+        "theme": "Farm Products",
+        "count": 25,
+        "avg_rs": 38.8,
+        "change_1m": 0.88,
+        "score": 3.66
+      },
+      {
+        "theme": "Copper",
+        "count": 8,
+        "avg_rs": 39.25,
+        "change_1m": -17.12,
+        "score": 3.65
+      },
+      {
+        "theme": "Grocery Stores",
+        "count": 13,
+        "avg_rs": 43.92,
+        "change_1m": -8.92,
+        "score": 3.64
+      },
+      {
+        "theme": "Banks - Diversified",
+        "count": 20,
+        "avg_rs": 51.25,
+        "change_1m": -18.3,
+        "score": 3.62
+      },
+      {
+        "theme": "Electronic Components",
+        "count": 43,
+        "avg_rs": 41.77,
+        "change_1m": -4.16,
+        "score": 3.6
+      },
+      {
+        "theme": "Auto Parts",
+        "count": 55,
+        "avg_rs": 37.22,
+        "change_1m": 1.11,
+        "score": 3.58
+      },
+      {
+        "theme": "Pollution & Treatment Controls",
+        "count": 19,
+        "avg_rs": 33.84,
+        "change_1m": -0.74,
+        "score": 3.5
+      },
+      {
+        "theme": "Silver",
+        "count": 7,
+        "avg_rs": 35.0,
+        "change_1m": -10.14,
+        "score": 3.47
+      },
+      {
+        "theme": "Chemicals",
+        "count": 16,
+        "avg_rs": 36.62,
+        "change_1m": -11.25,
+        "score": 3.46
+      },
+      {
+        "theme": "Oil & Gas Drilling",
+        "count": 9,
+        "avg_rs": 48.89,
+        "change_1m": -10.56,
+        "score": 3.46
+      },
+      {
+        "theme": "Apparel Retail",
+        "count": 32,
+        "avg_rs": 37.78,
+        "change_1m": -10.03,
+        "score": 3.33
+      },
+      {
+        "theme": "Real Estate Services",
+        "count": 46,
+        "avg_rs": 37.24,
+        "change_1m": -2.2,
+        "score": 3.24
+      },
+      {
+        "theme": "Oil & Gas Equipment & Services",
+        "count": 49,
+        "avg_rs": 39.29,
+        "change_1m": -4.53,
+        "score": 3.21
+      },
+      {
+        "theme": "Insurance - Life",
+        "count": 22,
+        "avg_rs": 45.32,
+        "change_1m": -9.18,
+        "score": 3.2
+      },
+      {
+        "theme": "Beverages - Wineries & Distilleries",
+        "count": 10,
+        "avg_rs": 34.9,
+        "change_1m": -2.3,
+        "score": 3.17
+      },
+      {
+        "theme": "Insurance - Specialty",
+        "count": 15,
+        "avg_rs": 44.8,
+        "change_1m": -3.2,
+        "score": 3.17
+      },
+      {
+        "theme": "Paper & Paper Products",
+        "count": 4,
+        "avg_rs": 40.5,
+        "change_1m": -0.75,
+        "score": 2.86
+      },
+      {
+        "theme": "Real Estate - Development",
+        "count": 13,
+        "avg_rs": 31.54,
+        "change_1m": -1.15,
+        "score": 2.77
+      },
+      {
+        "theme": "Semiconductor Equipment & Materials",
+        "count": 31,
+        "avg_rs": 33.68,
+        "change_1m": -10.45,
+        "score": 2.61
+      },
+      {
+        "theme": "Capital Markets",
+        "count": 91,
+        "avg_rs": 29.2,
+        "change_1m": -3.53,
+        "score": 2.6
+      },
+      {
+        "theme": "Electrical Equipment & Parts",
+        "count": 54,
+        "avg_rs": 28.76,
+        "change_1m": -0.2,
+        "score": 2.55
+      },
+      {
+        "theme": "Airports & Air Services",
+        "count": 8,
+        "avg_rs": 35.75,
+        "change_1m": -2.62,
+        "score": 2.53
+      },
+      {
+        "theme": "Auto Manufacturers",
+        "count": 26,
+        "avg_rs": 29.23,
+        "change_1m": 0.42,
+        "score": 2.51
+      },
+      {
+        "theme": "Gambling",
+        "count": 14,
+        "avg_rs": 27.07,
+        "change_1m": -4.93,
+        "score": 2.41
+      },
+      {
+        "theme": "Gold",
+        "count": 55,
+        "avg_rs": 33.91,
+        "change_1m": -5.62,
+        "score": 2.4
+      },
+      {
+        "theme": "Agricultural Inputs",
+        "count": 13,
+        "avg_rs": 30.15,
+        "change_1m": -8.0,
+        "score": 2.13
+      },
+      {
+        "theme": "Aluminum",
+        "count": 4,
+        "avg_rs": 28.25,
+        "change_1m": -4.5,
+        "score": 2.0
+      },
+      {
+        "theme": "Solar",
+        "count": 20,
+        "avg_rs": 20.65,
+        "change_1m": -1.35,
+        "score": 1.81
+      },
+      {
+        "theme": "Other Precious Metals & Mining",
+        "count": 14,
+        "avg_rs": 22.79,
+        "change_1m": -1.93,
+        "score": 1.61
+      },
+      {
+        "theme": "Other Industrial Metals & Mining",
+        "count": 51,
+        "avg_rs": 18.63,
+        "change_1m": -3.71,
+        "score": 1.32
+      },
+      {
+        "theme": "Uranium",
+        "count": 13,
+        "avg_rs": 14.77,
+        "change_1m": -0.92,
+        "score": 1.04
+      },
+      {
+        "theme": "Infrastructure Operations",
+        "count": 1,
+        "avg_rs": 24.0,
+        "change_1m": -12.0,
+        "score": 0.57
+      }
+    ]
   }
 ]

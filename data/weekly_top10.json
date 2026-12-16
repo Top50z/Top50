@@ -97,97 +97,97 @@
   },
   {
     "week": "2026-W51",
-    "asof": "2026-12-15",
+    "asof": "2026-12-16",
     "top10": [
       {
-        "ticker": "HR",
+        "ticker": "WELL",
         "theme": "REIT - Healthcare Facilities",
-        "score": 69.31,
+        "score": 70.02,
         "grade": "B",
-        "price": 20.49,
-        "price_score": 18.59,
-        "volume_score": 6.22
+        "price": 253.16,
+        "price_score": 18.92,
+        "volume_score": 4.91
       },
       {
         "ticker": "XERS",
         "theme": "Drug Manufacturers - Specialty & Generic",
-        "score": 68.55,
+        "score": 69.35,
         "grade": "B",
-        "price": 20.24,
-        "price_score": 19.75,
-        "volume_score": 5.74
+        "price": 20.08,
+        "price_score": 19.59,
+        "volume_score": 5.8
       },
       {
         "ticker": "AHR",
         "theme": "REIT - Healthcare Facilities",
-        "score": 68.54,
+        "score": 69.22,
         "grade": "B",
-        "price": 61.86,
-        "price_score": 19.17,
-        "volume_score": 3.29
+        "price": 61.93,
+        "price_score": 19.58,
+        "volume_score": 3.59
       },
       {
-        "ticker": "BRZE",
-        "theme": "Software - Application",
-        "score": 67.85,
-        "grade": "B",
-        "price": 46.65,
-        "price_score": 19.93,
-        "volume_score": 7.76
-      },
-      {
-        "ticker": "ALKS",
-        "theme": "Drug Manufacturers - Specialty & Generic",
-        "score": 67.34,
-        "grade": "B",
-        "price": 53.39,
-        "price_score": 19.18,
-        "volume_score": 3.76
-      },
-      {
-        "ticker": "ARX",
+        "ticker": "BWIN",
         "theme": "Insurance Brokers",
-        "score": 66.97,
+        "score": 68.41,
         "grade": "B",
-        "price": 20.04,
-        "price_score": 18.76,
-        "volume_score": 5.65
+        "price": 32.23,
+        "price_score": 19.47,
+        "volume_score": 5.56
       },
       {
-        "ticker": "RGR",
-        "theme": "Aerospace & Defense",
-        "score": 66.89,
+        "ticker": "ADPT",
+        "theme": "Diagnostics & Research",
+        "score": 68.31,
         "grade": "B",
-        "price": 53.41,
-        "price_score": 18.36,
-        "volume_score": 7.76
+        "price": 32.33,
+        "price_score": 18.88,
+        "volume_score": 6.3
       },
       {
-        "ticker": "PRCH",
-        "theme": "Insurance - Property & Casualty",
-        "score": 66.8,
+        "ticker": "DLTR",
+        "theme": "Discount Stores",
+        "score": 67.73,
         "grade": "B",
-        "price": 22.81,
-        "price_score": 18.45,
-        "volume_score": 4.94
+        "price": 146.71,
+        "price_score": 15.19,
+        "volume_score": 4.49
       },
       {
-        "ticker": "GSAT",
-        "theme": "Telecom Services",
-        "score": 66.54,
+        "ticker": "AXGN",
+        "theme": "Medical Devices",
+        "score": 67.63,
         "grade": "B",
-        "price": 86.78,
-        "price_score": 19.88,
-        "volume_score": 7.21
+        "price": 65.66,
+        "price_score": 19.9,
+        "volume_score": 6.48
       },
       {
-        "ticker": "JAN",
-        "theme": "REIT - Residential",
-        "score": 66.44,
+        "ticker": "ICLR",
+        "theme": "Diagnostics & Research",
+        "score": 67.26,
         "grade": "B",
-        "price": 34.98,
-        "price_score": 19.61,
-        "volume_score": 5.64
+        "price": 209.78,
+        "price_score": 18.65,
+        "volume_score": 6.59
+      },
+      {
+        "ticker": "ARDT",
+        "theme": "Medical Care Facilities",
+        "score": 67.13,
+        "grade": "B",
+        "price": 17.49,
+        "price_score": 18.84,
+        "volume_score": 3.92
+      },
+      {
+        "ticker": "PTC",
+        "theme": "Software - Application",
+        "score": 67.06,
+        "grade": "B",
+        "price": 196.49,
+        "price_score": 19.93,
+        "volume_score": 6.83
       }
     ]
   }
