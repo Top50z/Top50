@@ -94,5 +94,101 @@
         "volume_score": 10.0
       }
     ]
+  },
+  {
+    "week": "2026-W51",
+    "asof": "2026-12-15",
+    "top10": [
+      {
+        "ticker": "HR",
+        "theme": "REIT - Healthcare Facilities",
+        "score": 69.31,
+        "grade": "B",
+        "price": 20.49,
+        "price_score": 18.59,
+        "volume_score": 6.22
+      },
+      {
+        "ticker": "XERS",
+        "theme": "Drug Manufacturers - Specialty & Generic",
+        "score": 68.55,
+        "grade": "B",
+        "price": 20.24,
+        "price_score": 19.75,
+        "volume_score": 5.74
+      },
+      {
+        "ticker": "AHR",
+        "theme": "REIT - Healthcare Facilities",
+        "score": 68.54,
+        "grade": "B",
+        "price": 61.86,
+        "price_score": 19.17,
+        "volume_score": 3.29
+      },
+      {
+        "ticker": "BRZE",
+        "theme": "Software - Application",
+        "score": 67.85,
+        "grade": "B",
+        "price": 46.65,
+        "price_score": 19.93,
+        "volume_score": 7.76
+      },
+      {
+        "ticker": "ALKS",
+        "theme": "Drug Manufacturers - Specialty & Generic",
+        "score": 67.34,
+        "grade": "B",
+        "price": 53.39,
+        "price_score": 19.18,
+        "volume_score": 3.76
+      },
+      {
+        "ticker": "ARX",
+        "theme": "Insurance Brokers",
+        "score": 66.97,
+        "grade": "B",
+        "price": 20.04,
+        "price_score": 18.76,
+        "volume_score": 5.65
+      },
+      {
+        "ticker": "RGR",
+        "theme": "Aerospace & Defense",
+        "score": 66.89,
+        "grade": "B",
+        "price": 53.41,
+        "price_score": 18.36,
+        "volume_score": 7.76
+      },
+      {
+        "ticker": "PRCH",
+        "theme": "Insurance - Property & Casualty",
+        "score": 66.8,
+        "grade": "B",
+        "price": 22.81,
+        "price_score": 18.45,
+        "volume_score": 4.94
+      },
+      {
+        "ticker": "GSAT",
+        "theme": "Telecom Services",
+        "score": 66.54,
+        "grade": "B",
+        "price": 86.78,
+        "price_score": 19.88,
+        "volume_score": 7.21
+      },
+      {
+        "ticker": "JAN",
+        "theme": "REIT - Residential",
+        "score": 66.44,
+        "grade": "B",
+        "price": 34.98,
+        "price_score": 19.61,
+        "volume_score": 5.64
+      }
+    ]
   }
 ]
