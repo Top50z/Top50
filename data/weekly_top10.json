@@ -97,97 +97,97 @@
   },
   {
     "week": "2026-W51",
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "top10": [
       {
         "ticker": "WELL",
         "theme": "REIT - Healthcare Facilities",
-        "score": 70.02,
+        "score": 70.74,
         "grade": "B",
-        "price": 253.16,
-        "price_score": 18.92,
-        "volume_score": 4.91
+        "price": 254.45,
+        "price_score": 19.7,
+        "volume_score": 4.7
       },
       {
-        "ticker": "XERS",
-        "theme": "Drug Manufacturers - Specialty & Generic",
-        "score": 69.35,
+        "ticker": "GEO",
+        "theme": "Security & Protection Services",
+        "score": 70.15,
         "grade": "B",
-        "price": 20.08,
-        "price_score": 19.59,
-        "volume_score": 5.8
-      },
-      {
-        "ticker": "AHR",
-        "theme": "REIT - Healthcare Facilities",
-        "score": 69.22,
-        "grade": "B",
-        "price": 61.93,
-        "price_score": 19.58,
-        "volume_score": 3.59
-      },
-      {
-        "ticker": "BWIN",
-        "theme": "Insurance Brokers",
-        "score": 68.41,
-        "grade": "B",
-        "price": 32.23,
-        "price_score": 19.47,
-        "volume_score": 5.56
-      },
-      {
-        "ticker": "ADPT",
-        "theme": "Diagnostics & Research",
-        "score": 68.31,
-        "grade": "B",
-        "price": 32.33,
-        "price_score": 18.88,
-        "volume_score": 6.3
-      },
-      {
-        "ticker": "DLTR",
-        "theme": "Discount Stores",
-        "score": 67.73,
-        "grade": "B",
-        "price": 146.71,
-        "price_score": 15.19,
-        "volume_score": 4.49
-      },
-      {
-        "ticker": "AXGN",
-        "theme": "Medical Devices",
-        "score": 67.63,
-        "grade": "B",
-        "price": 65.66,
-        "price_score": 19.9,
-        "volume_score": 6.48
+        "price": 34.53,
+        "price_score": 19.63,
+        "volume_score": 6.92
       },
       {
         "ticker": "ICLR",
         "theme": "Diagnostics & Research",
-        "score": 67.26,
+        "score": 69.71,
         "grade": "B",
-        "price": 209.78,
-        "price_score": 18.65,
-        "volume_score": 6.59
+        "price": 210.76,
+        "price_score": 18.81,
+        "volume_score": 6.82
+      },
+      {
+        "ticker": "AHR",
+        "theme": "REIT - Healthcare Facilities",
+        "score": 69.65,
+        "grade": "B",
+        "price": 63.39,
+        "price_score": 20.0,
+        "volume_score": 3.8
+      },
+      {
+        "ticker": "XERS",
+        "theme": "Drug Manufacturers - Specialty & Generic",
+        "score": 68.77,
+        "grade": "B",
+        "price": 20.64,
+        "price_score": 19.99,
+        "volume_score": 5.6
+      },
+      {
+        "ticker": "LH",
+        "theme": "Diagnostics & Research",
+        "score": 68.37,
+        "grade": "B",
+        "price": 381.89,
+        "price_score": 19.64,
+        "volume_score": 5.01
       },
       {
         "ticker": "ARDT",
         "theme": "Medical Care Facilities",
-        "score": 67.13,
+        "score": 68.25,
         "grade": "B",
-        "price": 17.49,
-        "price_score": 18.84,
-        "volume_score": 3.92
+        "price": 17.96,
+        "price_score": 19.34,
+        "volume_score": 4.62
       },
       {
-        "ticker": "PTC",
-        "theme": "Software - Application",
-        "score": 67.06,
+        "ticker": "DLTR",
+        "theme": "Discount Stores",
+        "score": 68.24,
         "grade": "B",
-        "price": 196.49,
-        "price_score": 19.93,
-        "volume_score": 6.83
+        "price": 147.5,
+        "price_score": 18.26,
+        "volume_score": 4.46
+      },
+      {
+        "ticker": "ADPT",
+        "theme": "Diagnostics & Research",
+        "score": 68.14,
+        "grade": "B",
+        "price": 31.7,
+        "price_score": 17.44,
+        "volume_score": 5.92
+      },
+      {
+        "ticker": "JAN",
+        "theme": "REIT - Residential",
+        "score": 68.09,
+        "grade": "B",
+        "price": 36.09,
+        "price_score": 19.96,
+        "volume_score": 5.59
       }
     ]
   }
