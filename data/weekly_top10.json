@@ -97,97 +97,97 @@
   },
   {
     "week": "2026-W51",
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "top10": [
-      {
-        "ticker": "WELL",
-        "theme": "REIT - Healthcare Facilities",
-        "score": 70.74,
-        "grade": "B",
-        "price": 254.45,
-        "price_score": 19.7,
-        "volume_score": 4.7
-      },
       {
         "ticker": "GEO",
         "theme": "Security & Protection Services",
-        "score": 70.15,
+        "score": 69.65,
         "grade": "B",
-        "price": 34.53,
-        "price_score": 19.63,
-        "volume_score": 6.92
+        "price": 34.41,
+        "price_score": 19.56,
+        "volume_score": 6.69
       },
       {
         "ticker": "ICLR",
         "theme": "Diagnostics & Research",
-        "score": 69.71,
+        "score": 69.42,
         "grade": "B",
-        "price": 210.76,
-        "price_score": 18.81,
-        "volume_score": 6.82
+        "price": 211.73,
+        "price_score": 18.88,
+        "volume_score": 6.73
       },
       {
-        "ticker": "AHR",
-        "theme": "REIT - Healthcare Facilities",
-        "score": 69.65,
-        "grade": "B",
-        "price": 63.39,
-        "price_score": 20.0,
-        "volume_score": 3.8
-      },
-      {
-        "ticker": "XERS",
-        "theme": "Drug Manufacturers - Specialty & Generic",
-        "score": 68.77,
-        "grade": "B",
-        "price": 20.64,
-        "price_score": 19.99,
-        "volume_score": 5.6
-      },
-      {
-        "ticker": "LH",
+        "ticker": "IDXX",
         "theme": "Diagnostics & Research",
-        "score": 68.37,
+        "score": 68.64,
         "grade": "B",
-        "price": 381.89,
-        "price_score": 19.64,
-        "volume_score": 5.01
-      },
-      {
-        "ticker": "ARDT",
-        "theme": "Medical Care Facilities",
-        "score": 68.25,
-        "grade": "B",
-        "price": 17.96,
-        "price_score": 19.34,
-        "volume_score": 4.62
-      },
-      {
-        "ticker": "DLTR",
-        "theme": "Discount Stores",
-        "score": 68.24,
-        "grade": "B",
-        "price": 147.5,
-        "price_score": 18.26,
-        "volume_score": 4.46
+        "price": 710.73,
+        "price_score": 19.36,
+        "volume_score": 4.84
       },
       {
         "ticker": "ADPT",
         "theme": "Diagnostics & Research",
-        "score": 68.14,
+        "score": 68.2,
         "grade": "B",
-        "price": 31.7,
-        "price_score": 17.44,
-        "volume_score": 5.92
+        "price": 32.48,
+        "price_score": 17.9,
+        "volume_score": 5.78
       },
       {
-        "ticker": "JAN",
-        "theme": "REIT - Residential",
-        "score": 68.09,
+        "ticker": "ARDT",
+        "theme": "Medical Care Facilities",
+        "score": 68.18,
         "grade": "B",
-        "price": 36.09,
-        "price_score": 19.96,
-        "volume_score": 5.59
+        "price": 17.83,
+        "price_score": 19.2,
+        "volume_score": 4.37
+      },
+      {
+        "ticker": "BRZE",
+        "theme": "Software - Application",
+        "score": 68.0,
+        "grade": "B",
+        "price": 46.65,
+        "price_score": 19.93,
+        "volume_score": 7.82
+      },
+      {
+        "ticker": "WELL",
+        "theme": "REIT - Healthcare Facilities",
+        "score": 67.85,
+        "grade": "B",
+        "price": 253.47,
+        "price_score": 19.63,
+        "volume_score": 2.98
+      },
+      {
+        "ticker": "INSM",
+        "theme": "Biotechnology",
+        "score": 67.84,
+        "grade": "B",
+        "price": 170.4,
+        "price_score": 18.3,
+        "volume_score": 6.55
+      },
+      {
+        "ticker": "XERS",
+        "theme": "Drug Manufacturers - Specialty & Generic",
+        "score": 67.73,
+        "grade": "B",
+        "price": 20.6,
+        "price_score": 19.77,
+        "volume_score": 5.15
+      },
+      {
+        "ticker": "NSIT",
+        "theme": "Electronics & Computer Distribution",
+        "score": 67.71,
+        "grade": "B",
+        "price": 173.86,
+        "price_score": 14.24,
+        "volume_score": 4.48
       }
     ]
   }
