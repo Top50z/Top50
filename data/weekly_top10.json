@@ -102,7 +102,7 @@
       {
         "ticker": "GEO",
         "theme": "Security & Protection Services",
-        "score": 69.65,
+        "score": 69.38,
         "grade": "B",
         "price": 34.41,
         "price_score": 19.56,
@@ -111,83 +111,83 @@
       {
         "ticker": "ICLR",
         "theme": "Diagnostics & Research",
-        "score": 69.42,
+        "score": 69.23,
         "grade": "B",
         "price": 211.73,
         "price_score": 18.88,
         "volume_score": 6.73
       },
       {
-        "ticker": "IDXX",
-        "theme": "Diagnostics & Research",
-        "score": 68.64,
-        "grade": "B",
-        "price": 710.73,
-        "price_score": 19.36,
-        "volume_score": 4.84
-      },
-      {
-        "ticker": "ADPT",
-        "theme": "Diagnostics & Research",
-        "score": 68.2,
-        "grade": "B",
-        "price": 32.48,
-        "price_score": 17.9,
-        "volume_score": 5.78
-      },
-      {
         "ticker": "ARDT",
         "theme": "Medical Care Facilities",
-        "score": 68.18,
+        "score": 68.85,
         "grade": "B",
         "price": 17.83,
         "price_score": 19.2,
         "volume_score": 4.37
       },
       {
-        "ticker": "BRZE",
-        "theme": "Software - Application",
-        "score": 68.0,
+        "ticker": "IDXX",
+        "theme": "Diagnostics & Research",
+        "score": 68.46,
         "grade": "B",
-        "price": 46.65,
-        "price_score": 19.93,
-        "volume_score": 7.82
+        "price": 710.73,
+        "price_score": 19.36,
+        "volume_score": 4.85
       },
       {
-        "ticker": "WELL",
-        "theme": "REIT - Healthcare Facilities",
-        "score": 67.85,
+        "ticker": "LFST",
+        "theme": "Medical Care Facilities",
+        "score": 68.12,
         "grade": "B",
-        "price": 253.47,
-        "price_score": 19.63,
-        "volume_score": 2.98
+        "price": 15.15,
+        "price_score": 19.35,
+        "volume_score": 5.35
       },
       {
         "ticker": "INSM",
         "theme": "Biotechnology",
-        "score": 67.84,
+        "score": 68.1,
         "grade": "B",
         "price": 170.4,
         "price_score": 18.3,
         "volume_score": 6.55
       },
       {
+        "ticker": "BRZE",
+        "theme": "Software - Application",
+        "score": 68.08,
+        "grade": "B",
+        "price": 46.65,
+        "price_score": 19.93,
+        "volume_score": 7.82
+      },
+      {
+        "ticker": "ADPT",
+        "theme": "Diagnostics & Research",
+        "score": 68.0,
+        "grade": "B",
+        "price": 32.48,
+        "price_score": 17.9,
+        "volume_score": 5.78
+      },
+      {
+        "ticker": "AXGN",
+        "theme": "Medical Devices",
+        "score": 67.81,
+        "grade": "B",
+        "price": 65.9,
+        "price_score": 19.72,
+        "volume_score": 5.88
+      },
+      {
         "ticker": "XERS",
         "theme": "Drug Manufacturers - Specialty & Generic",
-        "score": 67.73,
+        "score": 67.68,
         "grade": "B",
         "price": 20.6,
         "price_score": 19.77,
         "volume_score": 5.15
-      },
-      {
-        "ticker": "NSIT",
-        "theme": "Electronics & Computer Distribution",
-        "score": 67.71,
-        "grade": "B",
-        "price": 173.86,
-        "price_score": 14.24,
-        "volume_score": 4.48
       }
     ]
   }
