@@ -193,97 +193,97 @@
   },
   {
     "week": "2026-W52",
-    "asof": "2026-12-22",
+    "asof": "2026-12-23",
     "top10": [
       {
         "ticker": "GEO",
         "theme": "Security & Protection Services",
-        "score": 69.77,
+        "score": 69.97,
         "grade": "B",
-        "price": 33.99,
-        "price_score": 19.32,
-        "volume_score": 6.52
+        "price": 34.34,
+        "price_score": 19.52,
+        "volume_score": 6.46
       },
       {
         "ticker": "ZIM",
         "theme": "Marine Shipping",
-        "score": 69.18,
+        "score": 69.35,
         "grade": "B",
-        "price": 33.6,
-        "price_score": 19.85,
-        "volume_score": 5.25
-      },
-      {
-        "ticker": "ICLR",
-        "theme": "Diagnostics & Research",
-        "score": 68.99,
-        "grade": "B",
-        "price": 215.18,
-        "price_score": 19.12,
-        "volume_score": 6.83
-      },
-      {
-        "ticker": "GDYN",
-        "theme": "Information Technology Services",
-        "score": 68.59,
-        "grade": "B",
-        "price": 15.65,
-        "price_score": 19.56,
-        "volume_score": 6.08
+        "price": 33.64,
+        "price_score": 19.73,
+        "volume_score": 5.46
       },
       {
         "ticker": "ZS",
         "theme": "Software - Infrastructure",
-        "score": 68.49,
+        "score": 69.0,
         "grade": "B",
-        "price": 282.74,
-        "price_score": 17.88,
-        "volume_score": 7.6
+        "price": 287.24,
+        "price_score": 18.17,
+        "volume_score": 7.79
       },
       {
-        "ticker": "LFST",
-        "theme": "Medical Care Facilities",
-        "score": 68.45,
+        "ticker": "ICLR",
+        "theme": "Diagnostics & Research",
+        "score": 68.87,
         "grade": "B",
-        "price": 14.84,
-        "price_score": 18.94,
-        "volume_score": 6.31
+        "price": 214.6,
+        "price_score": 19.07,
+        "volume_score": 6.72
       },
       {
         "ticker": "ARDT",
         "theme": "Medical Care Facilities",
-        "score": 68.42,
+        "score": 68.78,
         "grade": "B",
-        "price": 17.77,
-        "price_score": 19.14,
-        "volume_score": 4.37
+        "price": 17.94,
+        "price_score": 19.32,
+        "volume_score": 4.52
       },
       {
-        "ticker": "BRZE",
-        "theme": "Software - Application",
-        "score": 68.32,
+        "ticker": "LFST",
+        "theme": "Medical Care Facilities",
+        "score": 68.63,
         "grade": "B",
-        "price": 46.75,
-        "price_score": 19.97,
-        "volume_score": 7.83
-      },
-      {
-        "ticker": "LSCC",
-        "theme": "Semiconductors",
-        "score": 68.28,
-        "grade": "B",
-        "price": 187.38,
-        "price_score": 17.88,
-        "volume_score": 3.5
+        "price": 14.96,
+        "price_score": 19.11,
+        "volume_score": 6.28
       },
       {
         "ticker": "CBOE",
         "theme": "Financial Data & Stock Exchanges",
-        "score": 68.24,
+        "score": 68.44,
         "grade": "B",
-        "price": 371.98,
-        "price_score": 18.9,
-        "volume_score": 6.32
+        "price": 373.1,
+        "price_score": 18.96,
+        "volume_score": 6.43
+      },
+      {
+        "ticker": "PRG",
+        "theme": "Rental & Leasing Services",
+        "score": 67.91,
+        "grade": "B",
+        "price": 45.36,
+        "price_score": 19.01,
+        "volume_score": 5.31
+      },
+      {
+        "ticker": "LSCC",
+        "theme": "Semiconductors",
+        "score": 67.9,
+        "grade": "B",
+        "price": 183.9,
+        "price_score": 17.51,
+        "volume_score": 3.4
+      },
+      {
+        "ticker": "GDYN",
+        "theme": "Information Technology Services",
+        "score": 67.64,
+        "grade": "B",
+        "price": 15.15,
+        "price_score": 18.98,
+        "volume_score": 5.98
       }
     ]
   }
