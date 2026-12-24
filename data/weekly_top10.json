@@ -193,97 +193,97 @@
   },
   {
     "week": "2026-W52",
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "top10": [
       {
-        "ticker": "GEO",
-        "theme": "Security & Protection Services",
-        "score": 69.97,
+        "ticker": "SGRY",
+        "theme": "Medical Care Facilities",
+        "score": 72.32,
         "grade": "B",
-        "price": 34.34,
-        "price_score": 19.52,
-        "volume_score": 6.46
+        "price": 27.75,
+        "price_score": 19.91,
+        "volume_score": 7.75
       },
       {
         "ticker": "ZIM",
         "theme": "Marine Shipping",
-        "score": 69.35,
+        "score": 70.07,
         "grade": "B",
-        "price": 33.64,
-        "price_score": 19.73,
-        "volume_score": 5.46
-      },
-      {
-        "ticker": "ZS",
-        "theme": "Software - Infrastructure",
-        "score": 69.0,
-        "grade": "B",
-        "price": 287.24,
-        "price_score": 18.17,
-        "volume_score": 7.79
-      },
-      {
-        "ticker": "ICLR",
-        "theme": "Diagnostics & Research",
-        "score": 68.87,
-        "grade": "B",
-        "price": 214.6,
-        "price_score": 19.07,
-        "volume_score": 6.72
+        "price": 33.33,
+        "price_score": 19.45,
+        "volume_score": 5.77
       },
       {
         "ticker": "ARDT",
         "theme": "Medical Care Facilities",
-        "score": 68.78,
+        "score": 69.66,
         "grade": "B",
-        "price": 17.94,
-        "price_score": 19.32,
-        "volume_score": 4.52
+        "price": 18.04,
+        "price_score": 19.43,
+        "volume_score": 5.27
+      },
+      {
+        "ticker": "LBTYK",
+        "theme": "Telecom Services",
+        "score": 69.13,
+        "grade": "B",
+        "price": 12.27,
+        "price_score": 18.7,
+        "volume_score": 7.65
+      },
+      {
+        "ticker": "LILAK",
+        "theme": "Telecom Services",
+        "score": 69.12,
+        "grade": "B",
+        "price": 10.6,
+        "price_score": 18.02,
+        "volume_score": 6.23
       },
       {
         "ticker": "LFST",
         "theme": "Medical Care Facilities",
-        "score": 68.63,
+        "score": 68.87,
         "grade": "B",
-        "price": 14.96,
-        "price_score": 19.11,
-        "volume_score": 6.28
-      },
-      {
-        "ticker": "CBOE",
-        "theme": "Financial Data & Stock Exchanges",
-        "score": 68.44,
-        "grade": "B",
-        "price": 373.1,
-        "price_score": 18.96,
-        "volume_score": 6.43
-      },
-      {
-        "ticker": "PRG",
-        "theme": "Rental & Leasing Services",
-        "score": 67.91,
-        "grade": "B",
-        "price": 45.36,
-        "price_score": 19.01,
-        "volume_score": 5.31
-      },
-      {
-        "ticker": "LSCC",
-        "theme": "Semiconductors",
-        "score": 67.9,
-        "grade": "B",
-        "price": 183.9,
-        "price_score": 17.51,
-        "volume_score": 3.4
+        "price": 14.85,
+        "price_score": 18.95,
+        "volume_score": 6.67
       },
       {
         "ticker": "GDYN",
         "theme": "Information Technology Services",
-        "score": 67.64,
+        "score": 68.74,
         "grade": "B",
-        "price": 15.15,
-        "price_score": 18.98,
-        "volume_score": 5.98
+        "price": 15.37,
+        "price_score": 19.21,
+        "volume_score": 6.45
+      },
+      {
+        "ticker": "BRZE",
+        "theme": "Software - Application",
+        "score": 68.29,
+        "grade": "B",
+        "price": 46.69,
+        "price_score": 19.95,
+        "volume_score": 7.79
+      },
+      {
+        "ticker": "XERS",
+        "theme": "Drug Manufacturers - Specialty & Generic",
+        "score": 68.26,
+        "grade": "B",
+        "price": 20.79,
+        "price_score": 19.5,
+        "volume_score": 5.94
+      },
+      {
+        "ticker": "ZS",
+        "theme": "Software - Infrastructure",
+        "score": 68.16,
+        "grade": "B",
+        "price": 289.42,
+        "price_score": 18.29,
+        "volume_score": 7.92
       }
     ]
   }
