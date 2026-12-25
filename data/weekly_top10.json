@@ -198,7 +198,7 @@
       {
         "ticker": "SGRY",
         "theme": "Medical Care Facilities",
-        "score": 72.32,
+        "score": 71.88,
         "grade": "B",
         "price": 27.75,
         "price_score": 19.91,
@@ -207,83 +207,83 @@
       {
         "ticker": "ZIM",
         "theme": "Marine Shipping",
-        "score": 70.07,
+        "score": 70.69,
         "grade": "B",
         "price": 33.33,
-        "price_score": 19.45,
+        "price_score": 19.44,
         "volume_score": 5.77
       },
       {
-        "ticker": "ARDT",
-        "theme": "Medical Care Facilities",
-        "score": 69.66,
+        "ticker": "ADT",
+        "theme": "Security & Protection Services",
+        "score": 70.68,
         "grade": "B",
-        "price": 18.04,
-        "price_score": 19.43,
-        "volume_score": 5.27
+        "price": 10.0,
+        "price_score": 20.0,
+        "volume_score": 7.16
+      },
+      {
+        "ticker": "ZS",
+        "theme": "Software - Infrastructure",
+        "score": 69.81,
+        "grade": "B",
+        "price": 289.42,
+        "price_score": 18.29,
+        "volume_score": 7.92
       },
       {
         "ticker": "LBTYK",
         "theme": "Telecom Services",
-        "score": 69.13,
+        "score": 69.32,
         "grade": "B",
         "price": 12.27,
         "price_score": 18.7,
-        "volume_score": 7.65
+        "volume_score": 7.68
       },
       {
         "ticker": "LILAK",
         "theme": "Telecom Services",
-        "score": 69.12,
+        "score": 69.28,
         "grade": "B",
         "price": 10.6,
         "price_score": 18.02,
         "volume_score": 6.23
       },
       {
-        "ticker": "LFST",
+        "ticker": "ARDT",
         "theme": "Medical Care Facilities",
-        "score": 68.87,
+        "score": 69.22,
         "grade": "B",
-        "price": 14.85,
-        "price_score": 18.95,
-        "volume_score": 6.67
+        "price": 18.04,
+        "price_score": 19.43,
+        "volume_score": 5.27
+      },
+      {
+        "ticker": "PRG",
+        "theme": "Rental & Leasing Services",
+        "score": 68.91,
+        "grade": "B",
+        "price": 46.03,
+        "price_score": 19.29,
+        "volume_score": 6.03
+      },
+      {
+        "ticker": "FWONK",
+        "theme": "Entertainment",
+        "score": 68.71,
+        "grade": "B",
+        "price": 112.65,
+        "price_score": 19.12,
+        "volume_score": 7.06
       },
       {
         "ticker": "GDYN",
         "theme": "Information Technology Services",
-        "score": 68.74,
+        "score": 68.68,
         "grade": "B",
         "price": 15.37,
         "price_score": 19.21,
         "volume_score": 6.45
-      },
-      {
-        "ticker": "BRZE",
-        "theme": "Software - Application",
-        "score": 68.29,
-        "grade": "B",
-        "price": 46.69,
-        "price_score": 19.95,
-        "volume_score": 7.79
-      },
-      {
-        "ticker": "XERS",
-        "theme": "Drug Manufacturers - Specialty & Generic",
-        "score": 68.26,
-        "grade": "B",
-        "price": 20.79,
-        "price_score": 19.5,
-        "volume_score": 5.94
-      },
-      {
-        "ticker": "ZS",
-        "theme": "Software - Infrastructure",
-        "score": 68.16,
-        "grade": "B",
-        "price": 289.42,
-        "price_score": 18.29,
-        "volume_score": 7.92
       }
     ]
   }
