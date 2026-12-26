@@ -7166,9 +7166,9 @@
       {
         "theme": "Entertainment",
         "count": 45,
-        "avg_rs": 66.33,
-        "change_1m": 7.2,
-        "score": 11.77
+        "avg_rs": 66.36,
+        "change_1m": 7.33,
+        "score": 11.83
       },
       {
         "theme": "REIT - Healthcare Facilities",
@@ -7279,8 +7279,8 @@
         "theme": "Broadcasting",
         "count": 15,
         "avg_rs": 44.67,
-        "change_1m": 9.07,
-        "score": 9.12
+        "change_1m": 9.0,
+        "score": 9.09
       },
       {
         "theme": "Aerospace & Defense",
@@ -7468,7 +7468,7 @@
         "theme": "Software - Infrastructure",
         "count": 173,
         "avg_rs": 48.86,
-        "change_1m": 3.52,
+        "change_1m": 3.51,
         "score": 7.21
       },
       {
@@ -7538,8 +7538,8 @@
         "theme": "Oil & Gas Equipment & Services",
         "count": 49,
         "avg_rs": 48.12,
-        "change_1m": 5.12,
-        "score": 6.59
+        "change_1m": 5.08,
+        "score": 6.58
       },
       {
         "theme": "Consumer Electronics",
@@ -7566,7 +7566,7 @@
         "theme": "Medical Devices",
         "count": 135,
         "avg_rs": 46.62,
-        "change_1m": 2.51,
+        "change_1m": 2.5,
         "score": 6.32
       },
       {
@@ -7586,9 +7586,9 @@
       {
         "theme": "Specialty Business Services",
         "count": 42,
-        "avg_rs": 54.62,
-        "change_1m": -0.64,
-        "score": 6.2
+        "avg_rs": 54.6,
+        "change_1m": -0.67,
+        "score": 6.19
       },
       {
         "theme": "Business Equipment & Supplies",
@@ -7629,14 +7629,14 @@
         "theme": "Utilities - Regulated Electric",
         "count": 42,
         "avg_rs": 64.14,
-        "change_1m": 2.48,
-        "score": 6.03
+        "change_1m": 2.43,
+        "score": 6.01
       },
       {
         "theme": "Software - Application",
         "count": 223,
         "avg_rs": 48.94,
-        "change_1m": 1.0,
+        "change_1m": 1.01,
         "score": 6.0
       },
       {
@@ -7671,7 +7671,7 @@
         "theme": "Specialty Retail",
         "count": 41,
         "avg_rs": 51.1,
-        "change_1m": -5.49,
+        "change_1m": -5.51,
         "score": 5.83
       },
       {
@@ -7761,7 +7761,7 @@
       {
         "theme": "Asset Management",
         "count": 483,
-        "avg_rs": 53.44,
+        "avg_rs": 53.43,
         "change_1m": 2.34,
         "score": 5.09
       },
@@ -7839,7 +7839,7 @@
         "theme": "Shell Companies",
         "count": 444,
         "avg_rs": 63.0,
-        "change_1m": -2.38,
+        "change_1m": -2.35,
         "score": 4.6
       },
       {

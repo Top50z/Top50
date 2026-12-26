@@ -270,20 +270,20 @@
       {
         "ticker": "FWONK",
         "theme": "Entertainment",
-        "score": 68.71,
+        "score": 68.76,
         "grade": "B",
         "price": 112.65,
         "price_score": 19.12,
         "volume_score": 7.06
       },
       {
-        "ticker": "GDYN",
-        "theme": "Information Technology Services",
-        "score": 68.68,
+        "ticker": "BATRK",
+        "theme": "Entertainment",
+        "score": 68.69,
         "grade": "B",
-        "price": 15.37,
-        "price_score": 19.21,
-        "volume_score": 6.45
+        "price": 59.44,
+        "price_score": 19.95,
+        "volume_score": 5.45
       }
     ]
   }
