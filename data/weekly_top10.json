@@ -286,5 +286,101 @@
         "volume_score": 5.45
       }
     ]
+  },
+  {
+    "week": "2026-W53",
+    "asof": "2026-12-29",
+    "top10": [
+      {
+        "ticker": "ZIM",
+        "theme": "Marine Shipping",
+        "score": 72.6,
+        "grade": "B",
+        "price": 33.87,
+        "price_score": 19.66,
+        "volume_score": 6.49
+      },
+      {
+        "ticker": "SGRY",
+        "theme": "Medical Care Facilities",
+        "score": 71.8,
+        "grade": "B",
+        "price": 27.69,
+        "price_score": 19.85,
+        "volume_score": 7.74
+      },
+      {
+        "ticker": "PRG",
+        "theme": "Rental & Leasing Services",
+        "score": 71.31,
+        "grade": "B",
+        "price": 46.87,
+        "price_score": 19.64,
+        "volume_score": 6.67
+      },
+      {
+        "ticker": "ARDT",
+        "theme": "Medical Care Facilities",
+        "score": 70.77,
+        "grade": "B",
+        "price": 18.26,
+        "price_score": 19.67,
+        "volume_score": 6.59
+      },
+      {
+        "ticker": "GKOS",
+        "theme": "Medical Devices",
+        "score": 70.59,
+        "grade": "B",
+        "price": 275.97,
+        "price_score": 19.6,
+        "volume_score": 7.94
+      },
+      {
+        "ticker": "GDYN",
+        "theme": "Information Technology Services",
+        "score": 69.98,
+        "grade": "B",
+        "price": 15.6,
+        "price_score": 19.5,
+        "volume_score": 6.98
+      },
+      {
+        "ticker": "TRGP",
+        "theme": "Oil & Gas Midstream",
+        "score": 69.26,
+        "grade": "B",
+        "price": 320.14,
+        "price_score": 18.2,
+        "volume_score": 6.13
+      },
+      {
+        "ticker": "ZS",
+        "theme": "Software - Infrastructure",
+        "score": 69.18,
+        "grade": "B",
+        "price": 293.71,
+        "price_score": 18.33,
+        "volume_score": 7.73
+      },
+      {
+        "ticker": "IDXX",
+        "theme": "Diagnostics & Research",
+        "score": 68.77,
+        "grade": "B",
+        "price": 729.25,
+        "price_score": 19.84,
+        "volume_score": 6.15
+      },
+      {
+        "ticker": "LILAK",
+        "theme": "Telecom Services",
+        "score": 68.72,
+        "grade": "B",
+        "price": 10.42,
+        "price_score": 17.7,
+        "volume_score": 6.82
+      }
+    ]
   }
 ]
