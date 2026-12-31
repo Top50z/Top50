@@ -289,97 +289,97 @@
   },
   {
     "week": "2026-W53",
-    "asof": "2026-12-30",
+    "asof": "2026-12-31",
     "top10": [
-      {
-        "ticker": "KNTK",
-        "theme": "Oil & Gas Midstream",
-        "score": 73.78,
-        "grade": "B",
-        "price": 59.51,
-        "price_score": 19.54,
-        "volume_score": 6.2
-      },
       {
         "ticker": "ZIM",
         "theme": "Marine Shipping",
-        "score": 73.51,
+        "score": 73.15,
         "grade": "B",
-        "price": 33.69,
-        "price_score": 19.81,
-        "volume_score": 6.2
+        "price": 34.23,
+        "price_score": 19.97,
+        "volume_score": 6.23
       },
       {
         "ticker": "SGRY",
         "theme": "Medical Care Facilities",
-        "score": 71.85,
+        "score": 72.87,
         "grade": "B",
-        "price": 27.6,
-        "price_score": 19.78,
-        "volume_score": 7.59
+        "price": 27.69,
+        "price_score": 19.85,
+        "volume_score": 7.77
+      },
+      {
+        "ticker": "HUM",
+        "theme": "Healthcare Plans",
+        "score": 71.71,
+        "grade": "B",
+        "price": 439.6,
+        "price_score": 18.78,
+        "volume_score": 7.81
       },
       {
         "ticker": "DHT",
         "theme": "Oil & Gas Midstream",
-        "score": 71.12,
+        "score": 71.49,
         "grade": "B",
-        "price": 25.37,
-        "price_score": 14.29,
-        "volume_score": 7.07
+        "price": 25.51,
+        "price_score": 15.55,
+        "volume_score": 7.2
       },
       {
-        "ticker": "PRG",
-        "theme": "Rental & Leasing Services",
-        "score": 71.03,
+        "ticker": "PGNY",
+        "theme": "Healthcare Plans",
+        "score": 70.91,
         "grade": "B",
-        "price": 46.21,
-        "price_score": 19.36,
-        "volume_score": 6.84
-      },
-      {
-        "ticker": "ARDT",
-        "theme": "Medical Care Facilities",
-        "score": 70.98,
-        "grade": "B",
-        "price": 18.24,
-        "price_score": 19.64,
-        "volume_score": 6.56
-      },
-      {
-        "ticker": "GDYN",
-        "theme": "Information Technology Services",
-        "score": 70.54,
-        "grade": "B",
-        "price": 15.77,
-        "price_score": 19.71,
-        "volume_score": 7.26
-      },
-      {
-        "ticker": "TRGP",
-        "theme": "Oil & Gas Midstream",
-        "score": 70.41,
-        "grade": "B",
-        "price": 318.68,
-        "price_score": 18.07,
-        "volume_score": 6.15
+        "price": 38.43,
+        "price_score": 19.74,
+        "volume_score": 4.5
       },
       {
         "ticker": "BAH",
         "theme": "Consulting Services",
-        "score": 70.16,
+        "score": 69.95,
         "grade": "B",
-        "price": 111.23,
-        "price_score": 19.71,
-        "volume_score": 5.27
+        "price": 109.92,
+        "price_score": 19.48,
+        "volume_score": 5.82
       },
       {
-        "ticker": "GKOS",
-        "theme": "Medical Devices",
-        "score": 69.53,
+        "ticker": "SBLK",
+        "theme": "Marine Shipping",
+        "score": 69.71,
         "grade": "B",
-        "price": 274.43,
-        "price_score": 19.49,
-        "volume_score": 7.91
+        "price": 29.46,
+        "price_score": 15.21,
+        "volume_score": 7.76
+      },
+      {
+        "ticker": "SIRI",
+        "theme": "Entertainment",
+        "score": 69.69,
+        "grade": "B",
+        "price": 33.1,
+        "price_score": 18.38,
+        "volume_score": 6.57
+      },
+      {
+        "ticker": "ASC",
+        "theme": "Marine Shipping",
+        "score": 69.68,
+        "grade": "B",
+        "price": 21.38,
+        "price_score": 15.99,
+        "volume_score": 6.39
+      },
+      {
+        "ticker": "PRG",
+        "theme": "Rental & Leasing Services",
+        "score": 69.68,
+        "grade": "B",
+        "price": 45.96,
+        "price_score": 19.26,
+        "volume_score": 6.65
       }
     ]
   }
